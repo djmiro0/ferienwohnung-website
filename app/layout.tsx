@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { DocumentLanguage } from "@/components/DocumentLanguage";
 import { rootMetadata } from "@/lib/metadata";
 import "./globals.css";
@@ -14,6 +16,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <DocumentLanguage />
         {children}
+        {process.env.VERCEL === "1" && (
+          <>
+            <Analytics />
+            <SpeedInsights />
+          </>
+        )}
         <Script id="document-language" strategy="beforeInteractive">
           {languageScript}
         </Script>
