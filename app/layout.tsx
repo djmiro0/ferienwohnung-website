@@ -12,7 +12,7 @@ const languageScript = `document.documentElement.lang=location.pathname==="/sr"|
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de" data-theme="light" suppressHydrationWarning>
+    <html lang="de" suppressHydrationWarning>
       <body>
         <DocumentLanguage />
         {children}

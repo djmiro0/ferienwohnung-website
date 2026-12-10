@@ -1,6 +1,5 @@
 :root {
-  /* Follow the system preference while the layout uses its default light attribute. */
-  color-scheme: light dark;
+  color-scheme: light;
 
   --palette-forest: #09251c;
   --palette-ochre: #a55704;
@@ -13,18 +12,16 @@
   --forest-deep: color-mix(in srgb, var(--forest), black 24%);
   --dark-raised: color-mix(in srgb, var(--forest), var(--palette-cream) 8%);
   --dark-surface: color-mix(in srgb, var(--forest), var(--palette-cream) 13%);
-  --cream: light-dark(var(--palette-cream), var(--dark-raised));
-  --cream-light: light-dark(color-mix(in srgb, var(--palette-cream), var(--white) 40%), var(--forest));
-  --sand: light-dark(var(--palette-peach), var(--dark-raised));
+  --cream: var(--palette-cream);
+  --cream-light: color-mix(in srgb, var(--palette-cream), var(--white) 40%);
+  --sand: var(--palette-peach);
   --terracotta: var(--palette-ochre);
   --terracotta-hover: color-mix(in srgb, var(--terracotta), var(--forest) 16%);
-  --accent-text: light-dark(var(--terracotta-hover), var(--palette-peach));
-  --ink: light-dark(var(--forest), var(--palette-cream));
-  --muted: light-dark(
-    color-mix(in srgb, var(--forest), var(--palette-cream) 28%),
-    color-mix(in srgb, var(--palette-cream), var(--forest) 22%)
-  );
-  --surface: light-dark(var(--white), var(--dark-surface));
+  --accent-text: var(--terracotta-hover);
+  --ink: var(--forest);
+  --muted: var(--muted-on-light);
+  --muted-on-light: color-mix(in srgb, var(--forest), var(--palette-cream) 28%);
+  --surface: var(--white);
   --on-dark: var(--palette-cream);
   --on-accent: var(--white);
 
@@ -58,9 +55,22 @@
   --hero-discover-text: color-mix(in srgb, var(--white) 92%, transparent);
   --hero-discover-shadow: color-mix(in srgb, var(--forest-deep) 75%, transparent);
   --hero-booking-surface: color-mix(in srgb, var(--white), var(--palette-cream) 24%);
-  --hero-booking-muted: color-mix(in srgb, var(--forest), var(--palette-cream) 28%);
   --hero-booking-line: color-mix(in srgb, var(--forest) 20%, transparent);
 
   --legal-copy: var(--muted);
   --mobile-bar-shadow: rgba(0, 0, 0, 0.24);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --cream: var(--dark-raised);
+    --cream-light: var(--forest);
+    --sand: var(--dark-raised);
+    --accent-text: var(--palette-peach);
+    --ink: var(--palette-cream);
+    --muted: color-mix(in srgb, var(--palette-cream), var(--forest) 22%);
+    --surface: var(--dark-surface);
+  }
 }

@@ -392,7 +392,7 @@ h3 {
 
 .hero-booking-search label > span {
   margin-bottom: 3px;
-  color: var(--hero-booking-muted);
+  color: var(--muted-on-light);
   font-size: 0.61rem;
   font-weight: 750;
   letter-spacing: 0.11em;
@@ -450,7 +450,7 @@ h3 {
 .booking-search-status {
   grid-column: 1 / -1;
   padding: 6px 6px 0;
-  color: var(--hero-booking-muted);
+  color: var(--muted-on-light);
   font-size: 0.7rem;
 }
 

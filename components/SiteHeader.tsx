@@ -23,9 +23,9 @@ type HeaderCopy = {
 };
 
 const localeLinks: Array<{ locale: Locale; href: string; short: string }> = [
-  { locale: "de", href: "/#start", short: "DE" },
-  { locale: "en", href: "/en#start", short: "EN" },
-  { locale: "sr", href: "/sr#start", short: "SR" },
+  { locale: "de", href: "/", short: "DE" },
+  { locale: "en", href: "/en", short: "EN" },
+  { locale: "sr", href: "/sr", short: "SR" },
 ];
 
 export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy }) {
@@ -84,7 +84,11 @@ export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy 
                 lang={item.locale === "sr" ? "sr-Latn" : item.locale}
                 aria-current={locale === item.locale ? "page" : undefined}
                 title={copy.common.localeNames[item.locale]}
-                onClick={() => setOpen(false)}
+                scroll={false}
+                onNavigate={() => {
+                  setOpen(false);
+                  window.scrollTo({ top: 0, behavior: "instant" });
+                }}
               >
                 {item.short}
               </Link>
