@@ -67,7 +67,7 @@
   "direct": {
     "eyebrow": "Direkt ist besser",
     "titleLines": ["Mehr Aufenthalt.", "Weniger Umwege."],
-    "intro": "Buchen Sie direkt bei Ferienwohnungen Northeim – günstiger als über Booking.com und mit persönlichem Kontakt, wenn eine Frage auftaucht.",
+    "intro": "Direkt gebucht 10 % günstiger als über Booking.com",
     "benefits": [
       {
         "title": "Ohne Portalaufschlag",
@@ -84,6 +84,7 @@
     ]
   },
   "accommodations": {
+    "petsPolicy": "Haustiere sind leider nicht erlaubt.",
     "eyebrow": "Unsere Unterkünfte",
     "titleLines": ["Zwei Adressen.", "Ein gutes Gefühl."],
     "intro": "Wählen Sie zwischen zentraler Lage am Bahnhof und großzügiger Ruhe im Grünen.",
@@ -185,6 +186,7 @@
     "imageAlt": "Wohn- und Essbereich der Ferienwohnung Langenholtensen"
   },
   "booking": {
+    "cancellation": "Kostenlose Stornierung bis 3 Tage vor Anreise",
     "eyebrow": "Direktreservierung",
     "titleLines": ["Reisedaten wählen.", "Direkt buchen."],
     "intro": "Wählen Sie Unterkunft, Reisezeitraum und Personenzahl. Preise und Verfügbarkeit werden live aus Smoobu geladen und sind mit den Buchungsportalen synchronisiert.",
@@ -220,6 +222,47 @@
     "action": "Verfügbarkeit prüfen"
   },
   "legal": {
+    "terms": {
+      "title": "Allgemeine Geschäftsbedingungen",
+      "metadataTitle": "AGB",
+      "back": "Zurück zur Startseite",
+      "stand": "Stand: Dezember 2026",
+      "providerTitle": "1. Vermieter",
+      "sections": [
+        {
+          "title": "2. Vertragsschluss",
+          "body": "Mit Absenden der Buchung über das Buchungssystem gibt der Gast ein verbindliches Angebot ab. Der Vertrag kommt mit unserer Buchungsbestätigung per E-Mail zustande."
+        },
+        {
+          "title": "3. Kein Widerrufsrecht",
+          "body": "Für Beherbergungsverträge mit festem Termin besteht nach § 312g Abs. 2 Nr. 9 BGB kein gesetzliches Widerrufsrecht. Es gelten die Stornierungsbedingungen unter Punkt 5."
+        },
+        {
+          "title": "4. Preise und Zahlung",
+          "body": "Alle Preise sind Endpreise einschließlich Endreinigung. Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer berechnet. Der Gesamtbetrag ist innerhalb von 3 Tagen nach Buchung per Überweisung fällig, spätestens vor Anreise. Firmen erhalten auf Wunsch eine Rechnung."
+        },
+        {
+          "title": "5. Stornierung",
+          "body": "Eine kostenlose Stornierung ist bis 3 Tage vor Anreise möglich. Bei späterer Stornierung oder Nichtanreise berechnen wir 90 % des Übernachtungspreises; die Reinigungsgebühr entfällt. Können wir die Unterkunft für den Zeitraum anderweitig vermieten, wird der Erlös angerechnet. Dem Gast bleibt der Nachweis offen, dass uns kein oder ein geringerer Schaden entstanden ist."
+        },
+        {
+          "title": "6. An- und Abreise",
+          "body": "City Tiny House: Check-in ab 14 Uhr, Check-out bis 11 Uhr.\nFerienwohnung Langenholtensen: Check-in ab 15 Uhr, Check-out bis 12 Uhr.\nDie Zugangsdaten (Zahlenschloss) erhält der Gast mit der Buchungsbestätigung."
+        },
+        {
+          "title": "7. Belegung und Nutzung",
+          "body": "Die Unterkunft darf höchstens mit der gebuchten Personenzahl belegt werden. Rauchen ist in den Unterkünften nicht gestattet. Haustiere sind nicht erlaubt."
+        },
+        {
+          "title": "8. Haftung und Schäden",
+          "body": "Der Gast behandelt die Unterkunft pfleglich und meldet Schäden oder Mängel unverzüglich, damit wir Abhilfe schaffen können. Für schuldhaft verursachte Schäden haftet der Gast. Unsere Haftung ist auf Vorsatz und grobe Fahrlässigkeit beschränkt, außer bei Verletzung von Leben, Körper oder Gesundheit."
+        },
+        {
+          "title": "9. Schlussbestimmungen",
+          "body": "Es gilt deutsches Recht. Sollte eine Bestimmung unwirksam sein, bleibt der Vertrag im Übrigen wirksam."
+        }
+      ]
+    },
     "back": "Zur Startseite",
     "eyebrow": "Rechtliches",
     "translationNotice": "",

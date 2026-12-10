@@ -43,7 +43,7 @@ nicht als Projektabhängigkeit installiert.
 ```text
 app/
   (de)/              deutsche Start- und Rechtstexte unter `/`
-  [locale]/          englische und serbische Routen
+  en/, sr/           statische englische und serbische Routen
   layout.tsx         gemeinsames Root-Layout für Navigation ohne Seiten-Reload
   globals.css        Layout, Komponenten und responsive Regeln
   theme.css          einzige Quelle für alle UI-Farben und Theme-Tokens

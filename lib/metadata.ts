@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Locale, Messages } from "@/lib/i18n";
-import { languageAlternates, localizedPath } from "@/lib/i18n";
+import { getMessages, languageAlternates, localizedPath } from "@/lib/i18n";
 
 const siteUrl = "https://ferienwohnungen-northeim.com";
 const localeMap: Record<Locale, string> = {
@@ -72,5 +72,17 @@ export function createLegalMetadata(
       canonical: localizedPath(locale, path),
       languages: languageAlternates(path),
     },
+  };
+}
+
+export function createTermsMetadata(locale: Locale): Metadata {
+  const { metadataTitle } = getMessages(locale).legal.terms;
+  return {
+    title: `${metadataTitle} – Ferienwohnungen Northeim`,
+    alternates: {
+      canonical: localizedPath(locale, "/agb"),
+      languages: languageAlternates("/agb"),
+    },
+    robots: { index: false },
   };
 }

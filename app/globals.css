@@ -364,16 +364,18 @@ h3 {
 }
 
 .hero-booking-search {
+  --focus-ring: var(--terracotta-hover);
   position: relative;
   display: grid;
   width: min(100%, 1180px);
   grid-template-columns: 1fr 1fr 0.72fr 1.2fr auto;
   align-items: stretch;
-  border: 1px solid var(--line-soft);
+  border: 1px solid var(--hero-booking-line);
   border-radius: 18px;
   padding: 8px;
-  background: var(--surface);
-  color: var(--ink);
+  background: var(--hero-booking-surface);
+  color: var(--forest);
+  color-scheme: light;
   box-shadow: 0 24px 70px var(--mobile-bar-shadow);
   animation: hero-copy-in 850ms 430ms both;
 }
@@ -385,12 +387,12 @@ h3 {
   flex-direction: column;
   justify-content: center;
   padding: 8px 14px;
-  border-right: 1px solid var(--line);
+  border-right: 1px solid var(--hero-booking-line);
 }
 
 .hero-booking-search label > span {
   margin-bottom: 3px;
-  color: var(--muted);
+  color: var(--hero-booking-muted);
   font-size: 0.61rem;
   font-weight: 750;
   letter-spacing: 0.11em;
@@ -406,11 +408,16 @@ h3 {
   border: 0;
   padding: 0;
   background: var(--transparent);
-  color: var(--ink);
+  color: inherit;
   font: inherit;
   font-size: 0.88rem;
   font-weight: 700;
-  outline: 0;
+}
+
+.hero-booking-search input:focus-visible,
+.hero-booking-search select:focus-visible {
+  outline-width: 2px;
+  outline-offset: 2px;
 }
 
 .hero-booking-search button {
@@ -441,16 +448,54 @@ h3 {
 }
 
 .booking-search-status {
-  position: absolute;
-  top: calc(100% + 8px);
-  left: 10px;
-  color: var(--on-dark-soft);
+  grid-column: 1 / -1;
+  padding: 6px 6px 0;
+  color: var(--hero-booking-muted);
   font-size: 0.7rem;
 }
 
+.booking-cancellation {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+}
+
+.booking-cancellation a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero .booking-cancellation {
+  --focus-ring: var(--hero-accent);
+  color: var(--white);
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.hero .booking-cancellation a:hover {
+  color: var(--hero-accent);
+}
+
+.booking-utility .booking-cancellation {
+  text-align: center;
+}
+
 .hero-discover {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
   margin-top: 30px;
+  margin-inline: auto;
+  border-bottom: 0;
+  color: var(--hero-discover-text);
+  font-style: italic;
+  text-align: center;
+  text-shadow: 0 1px 5px var(--hero-discover-shadow);
   animation: hero-copy-in 850ms 520ms both;
+}
+
+.hero-discover:hover,
+.hero-discover:focus-visible {
+  color: var(--white);
 }
 
 .hero-actions {
@@ -1126,6 +1171,7 @@ h3 {
 
 .footer-bottom nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 24px;
 }
 
@@ -1201,6 +1247,29 @@ h3 {
   font-size: 0.8rem;
 }
 
+.legal-page.terms-page h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  overflow-wrap: anywhere;
+}
+
+.terms-page .terms-stand {
+  margin-bottom: 32px;
+  font-size: 0.9rem;
+}
+
+.terms-page .legal-notice {
+  margin: 0 0 24px;
+}
+
+.terms-page a {
+  overflow-wrap: anywhere;
+}
+
+.terms-page .legal-date a {
+  text-decoration: underline;
+}
+
 /* Scroll reveals */
 .reveal-ready [data-reveal] {
   opacity: 0;
@@ -1228,7 +1297,7 @@ h3 {
   }
 
   .hero-booking-search label:nth-of-type(-n + 2) {
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--hero-booking-line);
   }
 
   .hero-booking-search button {
@@ -1576,12 +1645,6 @@ h3 {
     min-width: 0;
   }
 
-  .booking-search-status {
-    top: calc(100% + 6px);
-    left: 4px;
-    max-width: 100%;
-  }
-
   .hero-discover {
     margin-top: 38px;
   }
@@ -1849,7 +1912,7 @@ h3 {
   .hero-booking-search label:nth-of-type(2),
   .hero-booking-search label:nth-of-type(4) {
     border-right: 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--hero-booking-line);
   }
 
   .hero-booking-search label:nth-of-type(4) {

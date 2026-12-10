@@ -67,7 +67,7 @@
   "direct": {
     "eyebrow": "Direktno je bolje",
     "titleLines": ["Više od boravka.", "Manje zaobilaznih puteva."],
-    "intro": "Rezervišite direktno kod Ferienwohnungen Northeim – povoljnije nego preko Booking.com-a i uz osobu kojoj se možete obratiti kad god imate pitanje.",
+    "intro": "Direktna rezervacija je 10% povoljnija nego preko Booking.com-a",
     "benefits": [
       {
         "title": "Bez dodatne provizije",
@@ -84,6 +84,7 @@
     ]
   },
   "accommodations": {
+    "petsPolicy": "Nažalost, kućni ljubimci nisu dozvoljeni.",
     "eyebrow": "Naš smeštaj",
     "titleLines": ["Dve adrese.", "Isti osećaj dobrodošlice."],
     "intro": "Izaberite centralnu lokaciju pored stanice ili prostran smeštaj u mirnom, zelenom okruženju.",
@@ -185,6 +186,7 @@
     "imageAlt": "Dnevni boravak i trpezarija u apartmanu Ferienwohnung Langenholtensen"
   },
   "booking": {
+    "cancellation": "Besplatno otkazivanje do 3 dana pre dolaska",
     "eyebrow": "Direktna rezervacija",
     "titleLines": ["Izaberite datume.", "Rezervišite direktno."],
     "intro": "Izaberite smeštaj, period boravka i broj gostiju. Cene i dostupnost učitavaju se uživo iz sistema Smoobu i usklađene su sa rezervacionim portalima.",
@@ -220,6 +222,47 @@
     "action": "Proverite dostupnost"
   },
   "legal": {
+    "terms": {
+      "title": "Opšti uslovi poslovanja",
+      "metadataTitle": "Opšti uslovi poslovanja",
+      "back": "Nazad na početnu stranicu",
+      "stand": "Stanje: decembar 2026.",
+      "providerTitle": "1. Izdavalac smeštaja",
+      "sections": [
+        {
+          "title": "2. Zaključenje ugovora",
+          "body": "Slanjem rezervacije preko sistema za rezervacije gost daje obavezujuću ponudu. Ugovor se zaključuje kada potvrdimo rezervaciju e-poštom."
+        },
+        {
+          "title": "3. Nema prava na odustanak",
+          "body": "Za ugovore o smeštaju sa unapred utvrđenim terminom ne postoji zakonsko pravo na odustanak prema § 312g st. 2 tačka 9 nemačkog Građanskog zakonika (BGB). Primenjuju se uslovi otkazivanja iz tačke 5."
+        },
+        {
+          "title": "4. Cene i plaćanje",
+          "body": "Sve cene su konačne i uključuju završno čišćenje. PDV se ne obračunava u skladu sa § 19 nemačkog Zakona o PDV-u (UStG), kojim je uređen režim za male preduzetnike. Ukupan iznos dospeva za uplatu bankovnim transferom u roku od 3 dana od rezervacije, a najkasnije pre dolaska. Firmama se na zahtev izdaje račun."
+        },
+        {
+          "title": "5. Otkazivanje",
+          "body": "Besplatno otkazivanje je moguće do 3 dana pre dolaska. Za kasnije otkazivanje ili nedolazak naplaćujemo 90% cene noćenja; naknada za čišćenje se ne naplaćuje. Ako smeštaj za taj period izdamo drugom gostu, ostvareni prihod se odbija od iznosa za naplatu. Gost ima pravo da dokaže da nismo pretrpeli štetu ili da je šteta bila manja."
+        },
+        {
+          "title": "6. Dolazak i odlazak",
+          "body": "City Tiny House: Prijava od 14 časova, odjava do 11 časova.\nFerienwohnung Langenholtensen: Prijava od 15 časova, odjava do 12 časova.\nGost dobija podatke za pristup (brava sa šifrom) uz potvrdu rezervacije."
+        },
+        {
+          "title": "7. Broj gostiju i korišćenje",
+          "body": "U smeštaju može boraviti najviše onoliko osoba koliko je navedeno u rezervaciji. Pušenje u smeštaju nije dozvoljeno. Kućni ljubimci nisu dozvoljeni."
+        },
+        {
+          "title": "8. Odgovornost i šteta",
+          "body": "Gost je dužan da pažljivo koristi smeštaj i da bez odlaganja prijavi svaku štetu ili nedostatak kako bismo ih mogli otkloniti. Gost odgovara za štetu koju je skrivio. Naša odgovornost je ograničena na nameru i grubu nepažnju, osim u slučaju povrede života, tela ili zdravlja."
+        },
+        {
+          "title": "9. Završne odredbe",
+          "body": "Primenjuje se nemačko pravo. Ako je neka odredba nevažeća, ostatak ugovora ostaje na snazi."
+        }
+      ]
+    },
     "back": "Nazad na početnu stranu",
     "eyebrow": "Pravne informacije",
     "translationNotice": "Ovaj prevod služi samo kao pomoć. Merodavna je nemačka verzija.",

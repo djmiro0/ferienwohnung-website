@@ -46,6 +46,11 @@ function Lines({ value }: { value: string[] }) {
 
 export function HomePage({ locale, messages }: { locale: Locale; messages: Messages }) {
   const homePath = localizedPath(locale);
+  const cancellationNote = (
+    <p className="booking-cancellation">
+      <Link href={localizedPath(locale, "/agb")}>{messages.booking.cancellation}</Link>
+    </p>
+  );
   const jsonLd = messages.accommodations.items.map((accommodation, index) => {
     const config = accommodationConfig[index];
 
@@ -100,6 +105,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
             </h1>
             <p className="hero-lead">{messages.hero.lead}</p>
             <HeroBookingSearch copy={messages.bookingSearch} />
+            {cancellationNote}
             <a className="hero-discover text-link text-link-light" href="#unterkuenfte">
               {messages.hero.discover} <span aria-hidden="true">↓</span>
             </a>
@@ -178,6 +184,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
                     <div className="accommodation-description">
                       <p className="eyebrow">{messages.accommodations.stayEyebrow}</p>
                       {accommodation.descriptions.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                      <p>{messages.accommodations.petsPolicy}</p>
                       <a className="button button-dark" href="#booking-search">
                         {messages.accommodations.book} <span aria-hidden="true">↗</span>
                       </a>
@@ -231,6 +238,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
         <section id="buchen" className="booking-section">
           <div className="booking-utility page-shell" data-reveal>
             <BookingWidget copy={messages.booking} />
+            {cancellationNote}
           </div>
         </section>
 
@@ -273,6 +281,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
             <nav aria-label={messages.footer.legalLabel}>
               <Link href={localizedPath(locale, "/impressum")}>{messages.footer.imprint}</Link>
               <Link href={localizedPath(locale, "/datenschutz")}>{messages.footer.privacy}</Link>
+              <Link href={localizedPath(locale, "/agb")}>{messages.legal.terms.metadataTitle}</Link>
             </nav>
           </div>
         </div>

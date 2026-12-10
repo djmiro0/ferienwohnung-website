@@ -67,7 +67,7 @@
   "direct": {
     "eyebrow": "Direct is better",
     "titleLines": ["More of your stay.", "Fewer detours."],
-    "intro": "Book direct with Ferienwohnungen Northeim – better value than Booking.com and with a real person to contact whenever a question comes up.",
+    "intro": "Book direct and save 10% compared with Booking.com",
     "benefits": [
       {
         "title": "No portal markup",
@@ -84,6 +84,7 @@
     ]
   },
   "accommodations": {
+    "petsPolicy": "Unfortunately, pets are not allowed.",
     "eyebrow": "Our apartments",
     "titleLines": ["Two addresses.", "One welcoming feeling."],
     "intro": "Choose between a central location by the station and generous space in peaceful green surroundings.",
@@ -185,6 +186,7 @@
     "imageAlt": "Living and dining area at Ferienwohnung Langenholtensen"
   },
   "booking": {
+    "cancellation": "Free cancellation up to 3 days before arrival",
     "eyebrow": "Direct booking",
     "titleLines": ["Choose your dates.", "Book direct."],
     "intro": "Select an apartment, travel dates and number of guests. Prices and availability are loaded live from Smoobu and synchronised with the booking portals.",
@@ -220,6 +222,47 @@
     "action": "Check availability"
   },
   "legal": {
+    "terms": {
+      "title": "Terms and Conditions",
+      "metadataTitle": "Terms and Conditions",
+      "back": "Back to the homepage",
+      "stand": "As of December 2026",
+      "providerTitle": "1. Rental provider",
+      "sections": [
+        {
+          "title": "2. Conclusion of the contract",
+          "body": "By submitting a booking through the booking system, the guest makes a binding offer. The contract is concluded when we confirm the booking by email."
+        },
+        {
+          "title": "3. No right of withdrawal",
+          "body": "Under section 312g(2) no. 9 of the German Civil Code (BGB), there is no statutory right of withdrawal for accommodation contracts with fixed dates. The cancellation terms in section 5 apply."
+        },
+        {
+          "title": "4. Prices and payment",
+          "body": "All prices are final and include final cleaning. No VAT is charged under section 19 of the German VAT Act (UStG), which governs the small business scheme. The full amount is due by bank transfer within 3 days of booking and no later than before arrival. Companies can request an invoice."
+        },
+        {
+          "title": "5. Cancellation",
+          "body": "Free cancellation is possible up to 3 days before arrival. For later cancellations or no-shows, we charge 90% of the accommodation price; the cleaning fee is waived. If we can re-let the accommodation for that period, the proceeds are credited against the charge. The guest may demonstrate that we suffered no loss or a smaller loss."
+        },
+        {
+          "title": "6. Arrival and departure",
+          "body": "City Tiny House: Check-in from 2 pm, check-out by 11 am.\nFerienwohnung Langenholtensen: Check-in from 3 pm, check-out by noon.\nThe guest receives the access details (combination lock) with the booking confirmation."
+        },
+        {
+          "title": "7. Occupancy and use",
+          "body": "The accommodation may only be occupied by up to the number of people stated in the booking. Smoking is prohibited inside the accommodation. Pets are not allowed."
+        },
+        {
+          "title": "8. Liability and damage",
+          "body": "The guest must treat the accommodation with care and report any damage or defects immediately so we can remedy them. The guest is liable for damage caused through their fault. Our liability is limited to intent and gross negligence, except in cases of injury to life, body or health."
+        },
+        {
+          "title": "9. Final provisions",
+          "body": "German law applies. If any provision is invalid, the rest of the contract remains in effect."
+        }
+      ]
+    },
     "back": "Back to home",
     "eyebrow": "Legal",
     "translationNotice": "This translation is provided for convenience. The German version is authoritative.",

@@ -55,6 +55,11 @@
   --hero-mobile-light: rgba(7, 28, 22, 0.42);
   --hero-mobile-bottom: rgba(7, 28, 22, 0.88);
   --hero-accent: var(--palette-peach);
+  --hero-discover-text: color-mix(in srgb, var(--white) 92%, transparent);
+  --hero-discover-shadow: color-mix(in srgb, var(--forest-deep) 75%, transparent);
+  --hero-booking-surface: color-mix(in srgb, var(--white), var(--palette-cream) 24%);
+  --hero-booking-muted: color-mix(in srgb, var(--forest), var(--palette-cream) 28%);
+  --hero-booking-line: color-mix(in srgb, var(--forest) 20%, transparent);
 
   --legal-copy: var(--muted);
   --mobile-bar-shadow: rgba(0, 0, 0, 0.24);
