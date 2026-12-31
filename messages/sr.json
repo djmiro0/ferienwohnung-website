@@ -37,7 +37,6 @@
     "titleSecondary": "Northeim",
     "lead": "Dva mirna smeštaja za kratke odmore, poslovna putovanja i duže boravke – uz ličan kontakt i direktnu rezervaciju.",
     "discover": "Pogledajte smeštaj",
-    "imageAlt": "Svetao dnevni boravak u objektu City Tiny House u Northeimu",
     "benefitsLabel": "Prednosti na prvi pogled",
     "benefits": [
       "2 smeštaja",
@@ -121,9 +120,31 @@
           { "term": "Ulazak", "detail": "beskontaktno, putem kutije za ključeve" },
           { "term": "Adresa", "detail": "Akazienstraße 9, 37154 Northeim" }
         ],
-        "imageAlt": "Dnevni boravak u objektu City Tiny House u Northeimu",
-        "galleryLivingAlt": "Dnevni boravak",
-        "galleryDetailAlt": "Detalj"
+        "photoAlts": [
+          "Dnevna soba sa upaljenom drvenom lampom i sofom – City Tiny House Northeim",
+          "Dnevna soba sa trpezarijom i sofom – City Tiny House Northeim",
+          "Bračni krevet ispod kosog plafona – City Tiny House Northeim",
+          "Kuhinja sa mikrotalasnom pećnicom, aparatom za kafu i sudoperom – City Tiny House Northeim",
+          "Terasa sa baštenskim stolom i pogledom na vrt – City Tiny House Northeim",
+          "Kupatilo sa tušem, WC šoljom i umivaonikom – City Tiny House Northeim",
+          "Dnevna soba sa televizorom, klub stolom i prozorom s pogledom na vrt – City Tiny House Northeim",
+          "Kutak za sedenje sa sofom i klub stolom – City Tiny House Northeim",
+          "TV komoda sa pametnim televizorom – City Tiny House Northeim",
+          "Klub sto sa biljkom – City Tiny House Northeim",
+          "Galerija za spavanje sa bračnim krevetom – City Tiny House Northeim",
+          "Čajna kuhinja sa mašinom za pranje sudova – City Tiny House Northeim",
+          "Frižider i friteza na vruć vazduh – City Tiny House Northeim",
+          "Otvoren frižider – City Tiny House Northeim",
+          "Posuđe, čaše i šolje – City Tiny House Northeim",
+          "Fioka sa priborom za jelo – City Tiny House Northeim",
+          "Mašina za pranje sudova – City Tiny House Northeim",
+          "Čiviluk na ulazu – City Tiny House Northeim",
+          "Stepenice do galerije za spavanje – City Tiny House Northeim",
+          "Ulaz u kuću uveče – City Tiny House Northeim",
+          "Venac na ulaznim vratima – City Tiny House Northeim",
+          "Mašina za pranje veša i mašina za sušenje veša – City Tiny House Northeim",
+          "Rasklopljena sofa u dnevnoj sobi – City Tiny House Northeim"
+        ]
       },
       {
         "id": "langenholtensen",
@@ -152,9 +173,33 @@
           { "term": "Ulazak", "detail": "beskontaktno, putem kutije za ključeve" },
           { "term": "Adresa", "detail": "Brunsteiner Str. 75, 37154 Northeim" }
         ],
-        "imageAlt": "Dnevni boravak i trpezarija u apartmanu Ferienwohnung Langenholtensen",
-        "galleryLivingAlt": "Dnevni boravak",
-        "galleryDetailAlt": "Detalj"
+        "photoAlts": [
+          "Dnevna soba sa trpezarijskim stolom i sofom – Ferienwohnung Langenholtensen",
+          "Spavaća soba sa bračnim krevetom – Ferienwohnung Langenholtensen",
+          "Kuhinja sa prozorom – Ferienwohnung Langenholtensen",
+          "Pogled na kuću sa zasebnim ulazom – Ferienwohnung Langenholtensen",
+          "Kupatilo sa kadom i WC šoljom – Ferienwohnung Langenholtensen",
+          "Osunčana dnevna soba sa trpezarijskim stolom i sofom – Ferienwohnung Langenholtensen",
+          "Trpezarijski sto i televizor – Ferienwohnung Langenholtensen",
+          "Komoda sa slikama i cvećem – Ferienwohnung Langenholtensen",
+          "Kuhinjski elementi sa šporetom i sudoperom – Ferienwohnung Langenholtensen",
+          "Kutak za čitanje sa foteljom – Ferienwohnung Langenholtensen",
+          "Kupatilo sa tušem – Ferienwohnung Langenholtensen",
+          "Terasa sa garniturom za sedenje – Ferienwohnung Langenholtensen",
+          "Vrt – Ferienwohnung Langenholtensen",
+          "Hodnik – Ferienwohnung Langenholtensen",
+          "Kuvalo za vodu i aparat za kafu – Ferienwohnung Langenholtensen",
+          "Fioka sa priborom za jelo – Ferienwohnung Langenholtensen",
+          "Ormarić za posuđe – Ferienwohnung Langenholtensen",
+          "Frižider – Ferienwohnung Langenholtensen",
+          "Ulaz u kuću – Ferienwohnung Langenholtensen",
+          "Mašina za pranje veša – Ferienwohnung Langenholtensen",
+          "Poljski put u blizini – Ferienwohnung Langenholtensen",
+          "Znak dobrodošlice u Langenholtensenu – Ferienwohnung Langenholtensen",
+          "Druga spavaća soba sa krevetom za jednu osobu – Ferienwohnung Langenholtensen",
+          "Dnevna soba sa rasklopljenom sofom – Ferienwohnung Langenholtensen",
+          "Rasklopljena sofa sa posteljinom – Ferienwohnung Langenholtensen"
+        ]
       }
     ]
   },
@@ -182,8 +227,7 @@
       "Brza veza sa stanicom, centrom i autoputem A7"
     ],
     "cta": "Pošaljite upit za poslovni boravak",
-    "mailSubject": "Upit za poslovni boravak",
-    "imageAlt": "Dnevni boravak i trpezarija u apartmanu Ferienwohnung Langenholtensen"
+    "mailSubject": "Upit za poslovni boravak"
   },
   "booking": {
     "cancellation": "Besplatno otkazivanje do 3 dana pre dolaska",

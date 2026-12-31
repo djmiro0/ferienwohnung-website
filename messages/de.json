@@ -37,7 +37,6 @@
     "titleSecondary": "Northeim",
     "lead": "Zwei ruhige Unterkünfte für Kurztrips, Geschäftsreisen und längere Aufenthalte – persönlich und direkt gebucht.",
     "discover": "Unterkünfte entdecken",
-    "imageAlt": "Heller Wohnbereich des City Tiny House in Northeim",
     "benefitsLabel": "Vorteile auf einen Blick",
     "benefits": [
       "2 Unterkünfte",
@@ -121,9 +120,31 @@
           { "term": "Zugang", "detail": "kontaktlos per Schlüsselbox" },
           { "term": "Adresse", "detail": "Akazienstraße 9, 37154 Northeim" }
         ],
-        "imageAlt": "Wohnbereich des City Tiny House in Northeim",
-        "galleryLivingAlt": "Wohnbereich",
-        "galleryDetailAlt": "Eindruck"
+        "photoAlts": [
+          "Wohnzimmer mit leuchtender Holzlampe und Sofa – City Tiny House Northeim",
+          "Wohnzimmer mit Essplatz und Sofa – City Tiny House Northeim",
+          "Doppelbett unter der Dachschräge – City Tiny House Northeim",
+          "Küche mit Mikrowelle, Kaffeemaschine und Spüle – City Tiny House Northeim",
+          "Terrasse mit Gartentisch und Blick in den Garten – City Tiny House Northeim",
+          "Badezimmer mit Dusche, WC und Waschbecken – City Tiny House Northeim",
+          "Wohnzimmer mit TV, Couchtisch und Fenster zum Garten – City Tiny House Northeim",
+          "Sofaecke mit Couchtisch – City Tiny House Northeim",
+          "TV-Board mit Smart-TV – City Tiny House Northeim",
+          "Couchtisch mit Pflanze – City Tiny House Northeim",
+          "Schlafgalerie mit Doppelbett – City Tiny House Northeim",
+          "Küchenzeile mit Geschirrspüler – City Tiny House Northeim",
+          "Kühlschrank mit Heißluftfritteuse – City Tiny House Northeim",
+          "Geöffneter Kühlschrank – City Tiny House Northeim",
+          "Geschirr, Gläser und Tassen – City Tiny House Northeim",
+          "Besteckschublade – City Tiny House Northeim",
+          "Geschirrspüler – City Tiny House Northeim",
+          "Garderobe im Eingang – City Tiny House Northeim",
+          "Treppe zur Schlafgalerie – City Tiny House Northeim",
+          "Hauseingang am Abend – City Tiny House Northeim",
+          "Türkranz am Eingang – City Tiny House Northeim",
+          "Waschmaschine und Trockner – City Tiny House Northeim",
+          "Ausgezogenes Schlafsofa im Wohnzimmer – City Tiny House Northeim"
+        ]
       },
       {
         "id": "langenholtensen",
@@ -152,9 +173,33 @@
           { "term": "Zugang", "detail": "kontaktlos per Schlüsselbox" },
           { "term": "Adresse", "detail": "Brunsteiner Str. 75, 37154 Northeim" }
         ],
-        "imageAlt": "Wohn- und Essbereich der Ferienwohnung Langenholtensen",
-        "galleryLivingAlt": "Wohnbereich",
-        "galleryDetailAlt": "Eindruck"
+        "photoAlts": [
+          "Wohnzimmer mit Esstisch und Sofa – Ferienwohnung Langenholtensen",
+          "Schlafzimmer mit Doppelbett – Ferienwohnung Langenholtensen",
+          "Küche mit Fenster – Ferienwohnung Langenholtensen",
+          "Hausansicht mit eigenem Eingang – Ferienwohnung Langenholtensen",
+          "Badezimmer mit Badewanne und WC – Ferienwohnung Langenholtensen",
+          "Wohnzimmer mit Esstisch und Sofa im Sonnenlicht – Ferienwohnung Langenholtensen",
+          "Esstisch und TV – Ferienwohnung Langenholtensen",
+          "Sideboard mit Bildern und Blumen – Ferienwohnung Langenholtensen",
+          "Küchenzeile mit Herd und Spüle – Ferienwohnung Langenholtensen",
+          "Leseecke mit Sessel – Ferienwohnung Langenholtensen",
+          "Badezimmer mit Dusche – Ferienwohnung Langenholtensen",
+          "Terrasse mit Loungemöbeln – Ferienwohnung Langenholtensen",
+          "Garten – Ferienwohnung Langenholtensen",
+          "Flur – Ferienwohnung Langenholtensen",
+          "Wasserkocher und Kaffeemaschine – Ferienwohnung Langenholtensen",
+          "Besteckschublade – Ferienwohnung Langenholtensen",
+          "Geschirrschrank – Ferienwohnung Langenholtensen",
+          "Kühlschrank – Ferienwohnung Langenholtensen",
+          "Hauseingang – Ferienwohnung Langenholtensen",
+          "Waschmaschine – Ferienwohnung Langenholtensen",
+          "Feldweg in der Umgebung – Ferienwohnung Langenholtensen",
+          "Willkommensschild von Langenholtensen – Ferienwohnung Langenholtensen",
+          "Zweites Schlafzimmer mit Einzelbett – Ferienwohnung Langenholtensen",
+          "Wohnzimmer mit ausgezogenem Schlafsofa – Ferienwohnung Langenholtensen",
+          "Bezogenes Schlafsofa – Ferienwohnung Langenholtensen"
+        ]
       }
     ]
   },
@@ -182,8 +227,7 @@
       "Schnelle Anbindung an Bahnhof, Innenstadt und A7"
     ],
     "cta": "Firmenaufenthalt anfragen",
-    "mailSubject": "Firmenanfrage",
-    "imageAlt": "Wohn- und Essbereich der Ferienwohnung Langenholtensen"
+    "mailSubject": "Firmenanfrage"
   },
   "booking": {
     "cancellation": "Kostenlose Stornierung bis 3 Tage vor Anreise",

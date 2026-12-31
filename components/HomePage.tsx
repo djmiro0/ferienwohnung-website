@@ -7,14 +7,11 @@ import { RevealObserver } from "@/components/RevealObserver";
 import { SiteHeader } from "@/components/SiteHeader";
 import type { Locale, Messages } from "@/lib/i18n";
 import { localizedPath } from "@/lib/i18n";
+import { getPhotos } from "@/lib/photos";
 
 const accommodationConfig = [
   {
     schemaId: "city-tiny-house",
-    prefix: "tiny" as const,
-    count: 21,
-    preview: [9, 1, 6, 18, 20],
-    image: "tiny-01.jpg",
     address: {
       streetAddress: "Akazienstraße 9",
       postalCode: "37154",
@@ -23,10 +20,6 @@ const accommodationConfig = [
   },
   {
     schemaId: "ferienwohnung-langenholtensen",
-    prefix: "langenholtensen" as const,
-    count: 31,
-    preview: [1, 4, 2, 30, 31],
-    image: "langenholtensen-01.jpg",
     address: {
       streetAddress: "Brunsteiner Straße 75",
       postalCode: "37154",
@@ -46,6 +39,7 @@ function Lines({ value }: { value: string[] }) {
 
 export function HomePage({ locale, messages }: { locale: Locale; messages: Messages }) {
   const homePath = localizedPath(locale);
+  const { galleries, hero, business } = getPhotos(messages);
   const cancellationNote = (
     <p className="booking-cancellation">
       <Link href={localizedPath(locale, "/agb")}>{messages.booking.cancellation}</Link>
@@ -61,7 +55,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
       name: accommodation.name,
       url: `https://ferienwohnungen-northeim.com${homePath === "/" ? "" : homePath}#${accommodation.id}`,
       description: accommodation.summary,
-      image: `https://ferienwohnungen-northeim.com/images/${config.image}`,
+      image: `https://ferienwohnungen-northeim.com${galleries[index][0].src}`,
       inLanguage: messages.htmlLang,
       telephone: ["+49 172 8690737", "+49 151 22030572"],
       address: {
@@ -89,8 +83,8 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
         <section className="hero" aria-labelledby="hero-title">
           <Image
             className="hero-image"
-            src="/images/tiny-05.jpg"
-            alt={messages.hero.imageAlt}
+            src={hero.src}
+            alt={hero.alt}
             fill
             priority
             quality={88}
@@ -143,7 +137,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
           </div>
 
           {messages.accommodations.items.map((accommodation, index) => {
-            const config = accommodationConfig[index];
+            const photos = galleries[index];
 
             return (
               <article className="accommodation" id={accommodation.id} key={accommodation.id}>
@@ -171,11 +165,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
                   <div data-reveal>
                     <Gallery
                       name={accommodation.name}
-                      prefix={config.prefix}
-                      count={config.count}
-                      preview={config.preview}
-                      livingAlt={accommodation.galleryLivingAlt}
-                      detailAlt={accommodation.galleryDetailAlt}
+                      photos={photos}
                       copy={messages.gallery}
                     />
                   </div>
@@ -213,8 +203,8 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
         <section id="firmen" className="business-section">
           <div className="business-image" data-reveal>
             <Image
-              src="/images/langenholtensen-04.jpg"
-              alt={messages.business.imageAlt}
+              src={business.src}
+              alt={business.alt}
               fill
               sizes="(max-width: 900px) 100vw, 50vw"
             />

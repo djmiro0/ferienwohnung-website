@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale, Messages } from "@/lib/i18n";
 import { getMessages, languageAlternates, localizedPath } from "@/lib/i18n";
+import { getPhotos } from "@/lib/photos";
 
 const siteUrl = "https://ferienwohnungen-northeim.com";
 const localeMap: Record<Locale, string> = {
@@ -24,6 +25,7 @@ export const rootMetadata: Metadata = {
 
 export function createHomeMetadata(locale: Locale, messages: Messages): Metadata {
   const canonical = localizedPath(locale);
+  const { hero } = getPhotos(messages);
 
   return {
     title: messages.metadata.title,
@@ -41,10 +43,10 @@ export function createHomeMetadata(locale: Locale, messages: Messages): Metadata
       type: "website",
       images: [
         {
-          url: "/images/tiny-05.jpg",
-          width: 1024,
-          height: 768,
-          alt: messages.hero.imageAlt,
+          url: hero.src,
+          width: 1920,
+          height: 1440,
+          alt: hero.alt,
         },
       ],
     },
@@ -52,7 +54,7 @@ export function createHomeMetadata(locale: Locale, messages: Messages): Metadata
       card: "summary_large_image",
       title: messages.metadata.ogTitle,
       description: messages.metadata.ogDescription,
-      images: ["/images/tiny-05.jpg"],
+      images: [hero.src],
     },
   };
 }

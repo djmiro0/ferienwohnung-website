@@ -5,11 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 type GalleryProps = {
   name: string;
-  prefix: "tiny" | "langenholtensen";
-  count: number;
-  preview: number[];
-  livingAlt: string;
-  detailAlt: string;
+  photos: { src: string; alt: string }[];
   copy: {
     galleryLabel: string;
     openPhoto: string;
@@ -25,11 +21,9 @@ type GalleryProps = {
   };
 };
 
-function imagePath(prefix: GalleryProps["prefix"], index: number) {
-  return `/images/${prefix}-${String(index + 1).padStart(2, "0")}.jpg`;
-}
-
-export function Gallery({ name, prefix, count, preview, livingAlt, detailAlt, copy }: GalleryProps) {
+export function Gallery({ name, photos, copy }: GalleryProps) {
+  const count = photos.length;
+  const preview = photos.slice(0, 5);
   const [active, setActive] = useState<number | null>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
 
@@ -56,29 +50,25 @@ export function Gallery({ name, prefix, count, preview, livingAlt, detailAlt, co
   return (
     <>
       <div className="gallery-grid" aria-label={`${copy.galleryLabel} ${name}`}>
-        {preview.map((photoNumber, position) => {
-          const index = photoNumber - 1;
-
-          return (
-            <button
-              className="gallery-item"
-              type="button"
-              key={photoNumber}
-              onClick={() => setActive(index)}
-              aria-label={`${name}: ${copy.openPhoto} ${photoNumber}`}
-            >
-              <Image
-                src={imagePath(prefix, index)}
-                alt={`${name} – ${position === 0 ? livingAlt : `${detailAlt} ${position + 1}`}`}
-                fill
-                sizes={position === 0 ? "(max-width: 720px) 100vw, 50vw" : "(max-width: 720px) 50vw, 25vw"}
-              />
-              {position === preview.length - 1 && (
-                <span className="gallery-count">{copy.allPhotos.replace("{count}", String(count))}</span>
-              )}
-            </button>
-          );
-        })}
+        {preview.map((photo, index) => (
+          <button
+            className="gallery-item"
+            type="button"
+            key={photo.src}
+            onClick={() => setActive(index)}
+            aria-label={`${copy.openPhoto} ${index + 1}: ${photo.alt}`}
+          >
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              fill
+              sizes={index === 0 ? "(max-width: 720px) 100vw, 50vw" : "(max-width: 720px) 50vw, 25vw"}
+            />
+            {index === preview.length - 1 && (
+              <span className="gallery-count">{copy.allPhotos.replace("{count}", String(count))}</span>
+            )}
+          </button>
+        ))}
       </div>
 
       {active !== null && (
@@ -96,10 +86,8 @@ export function Gallery({ name, prefix, count, preview, livingAlt, detailAlt, co
 
           <div className="lightbox-image">
             <Image
-              src={imagePath(prefix, active)}
-              alt={`${name} – ${copy.photoCount
-                .replace("{current}", String(active + 1))
-                .replace("{total}", String(count))}`}
+              src={photos[active].src}
+              alt={photos[active].alt}
               fill
               sizes="100vw"
               priority
@@ -110,7 +98,10 @@ export function Gallery({ name, prefix, count, preview, livingAlt, detailAlt, co
             <button type="button" onClick={() => setActive((active - 1 + count) % count)} aria-label={copy.previousLabel}>
               <span aria-hidden="true">←</span> {copy.previous}
             </button>
-            <span aria-live="polite">
+            <span
+              role="status"
+              aria-label={copy.photoCount.replace("{current}", String(active + 1)).replace("{total}", String(count))}
+            >
               {active + 1} / {count}
             </span>
             <button type="button" onClick={() => setActive((active + 1) % count)} aria-label={copy.nextLabel}>

@@ -37,7 +37,6 @@
     "titleSecondary": "Northeim",
     "lead": "Two peaceful places for short breaks, business travel and longer stays – booked personally and direct.",
     "discover": "Explore the apartments",
-    "imageAlt": "Bright living area at the City Tiny House in Northeim",
     "benefitsLabel": "Benefits at a glance",
     "benefits": [
       "2 apartments",
@@ -121,9 +120,31 @@
           { "term": "Access", "detail": "contactless via key box" },
           { "term": "Address", "detail": "Akazienstraße 9, 37154 Northeim" }
         ],
-        "imageAlt": "Living area at the City Tiny House in Northeim",
-        "galleryLivingAlt": "Living area",
-        "galleryDetailAlt": "View"
+        "photoAlts": [
+          "Living room with a lit wooden lamp and sofa – City Tiny House Northeim",
+          "Living room with dining area and sofa – City Tiny House Northeim",
+          "Double bed under the sloping ceiling – City Tiny House Northeim",
+          "Kitchen with microwave, coffee machine and sink – City Tiny House Northeim",
+          "Terrace with a table overlooking the garden – City Tiny House Northeim",
+          "Bathroom with shower, toilet and washbasin – City Tiny House Northeim",
+          "Living room with TV, coffee table and a window overlooking the garden – City Tiny House Northeim",
+          "Sofa and coffee table in the seating area – City Tiny House Northeim",
+          "TV unit with a smart TV – City Tiny House Northeim",
+          "Coffee table with a plant – City Tiny House Northeim",
+          "Sleeping loft with a double bed – City Tiny House Northeim",
+          "Kitchenette with dishwasher – City Tiny House Northeim",
+          "Fridge and air fryer – City Tiny House Northeim",
+          "Open fridge – City Tiny House Northeim",
+          "Crockery, glasses and cups – City Tiny House Northeim",
+          "Cutlery drawer – City Tiny House Northeim",
+          "Dishwasher – City Tiny House Northeim",
+          "Coat rack by the entrance – City Tiny House Northeim",
+          "Stairs to the sleeping loft – City Tiny House Northeim",
+          "Entrance in the evening – City Tiny House Northeim",
+          "Wreath on the front door – City Tiny House Northeim",
+          "Washing machine and tumble dryer – City Tiny House Northeim",
+          "Sofa bed folded out in the living room – City Tiny House Northeim"
+        ]
       },
       {
         "id": "langenholtensen",
@@ -152,9 +173,33 @@
           { "term": "Access", "detail": "contactless via key box" },
           { "term": "Address", "detail": "Brunsteiner Str. 75, 37154 Northeim" }
         ],
-        "imageAlt": "Living and dining area at Ferienwohnung Langenholtensen",
-        "galleryLivingAlt": "Living area",
-        "galleryDetailAlt": "View"
+        "photoAlts": [
+          "Living room with dining table and sofa – Ferienwohnung Langenholtensen",
+          "Bedroom with a double bed – Ferienwohnung Langenholtensen",
+          "Kitchen with a window – Ferienwohnung Langenholtensen",
+          "Exterior of the house with a private entrance – Ferienwohnung Langenholtensen",
+          "Bathroom with bath and toilet – Ferienwohnung Langenholtensen",
+          "Sunlit living room with dining table and sofa – Ferienwohnung Langenholtensen",
+          "Dining table and TV – Ferienwohnung Langenholtensen",
+          "Sideboard with pictures and flowers – Ferienwohnung Langenholtensen",
+          "Kitchenette with hob and sink – Ferienwohnung Langenholtensen",
+          "Reading nook with an armchair – Ferienwohnung Langenholtensen",
+          "Bathroom with shower – Ferienwohnung Langenholtensen",
+          "Terrace with outdoor lounge seating – Ferienwohnung Langenholtensen",
+          "Garden – Ferienwohnung Langenholtensen",
+          "Hallway – Ferienwohnung Langenholtensen",
+          "Kettle and coffee machine – Ferienwohnung Langenholtensen",
+          "Cutlery drawer – Ferienwohnung Langenholtensen",
+          "Cupboard with crockery – Ferienwohnung Langenholtensen",
+          "Fridge – Ferienwohnung Langenholtensen",
+          "Entrance to the house – Ferienwohnung Langenholtensen",
+          "Washing machine – Ferienwohnung Langenholtensen",
+          "Country lane nearby – Ferienwohnung Langenholtensen",
+          "Welcome sign for Langenholtensen – Ferienwohnung Langenholtensen",
+          "Second bedroom with a single bed – Ferienwohnung Langenholtensen",
+          "Living room with the sofa bed folded out – Ferienwohnung Langenholtensen",
+          "Sofa bed made up with bedding – Ferienwohnung Langenholtensen"
+        ]
       }
     ]
   },
@@ -182,8 +227,7 @@
       "Quick access to the station, town centre and A7"
     ],
     "cta": "Enquire about a business stay",
-    "mailSubject": "Business stay enquiry",
-    "imageAlt": "Living and dining area at Ferienwohnung Langenholtensen"
+    "mailSubject": "Business stay enquiry"
   },
   "booking": {
     "cancellation": "Free cancellation up to 3 days before arrival",
