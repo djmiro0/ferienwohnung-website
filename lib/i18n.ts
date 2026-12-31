@@ -25,9 +25,9 @@ export function localizedPath(locale: Locale, path = "/"): string {
 
 export function languageAlternates(path = "/") {
   return {
-    "de-DE": localizedPath("de", path),
+    de: localizedPath("de", path),
     en: localizedPath("en", path),
-    "sr-Latn": localizedPath("sr", path),
+    sr: localizedPath("sr", path),
     "x-default": localizedPath("de", path),
   };
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 
 type HeaderCopy = {
@@ -12,6 +12,7 @@ type HeaderCopy = {
   };
   navigation: {
     label: string;
+    skipToContent: string;
     accommodations: string;
     business: string;
     contact: string;
@@ -28,26 +29,45 @@ const localeLinks: Array<{ locale: Locale; href: string; short: string }> = [
   { locale: "sr", href: "/sr", short: "SR" },
 ];
 
-export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy }) {
+export function SiteHeader({ locale, copy, slug }: { locale: Locale; copy: HeaderCopy; slug?: string }) {
+  const home = slug ? (locale === "de" ? "/" : `/${locale}`) : "";
   const [open, setOpen] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
+    if (!open) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      toggle.current?.focus({ preventScroll: true });
+    };
+    const closeOutside = (event: Event) => {
+      if (event.target instanceof Node && !toggle.current?.closest("header")?.contains(event.target)) {
+        setOpen(false);
+      }
     };
 
     window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, []);
+    window.addEventListener("focusin", closeOutside);
+    window.addEventListener("pointerdown", closeOutside);
+    return () => {
+      window.removeEventListener("keydown", closeOnEscape);
+      window.removeEventListener("focusin", closeOutside);
+      window.removeEventListener("pointerdown", closeOutside);
+    };
+  }, [open]);
 
   const links = [
-    { href: "#unterkuenfte", label: copy.navigation.accommodations },
-    { href: "#firmen", label: copy.navigation.business },
-    { href: "#kontakt", label: copy.navigation.contact },
+    { href: `${home}#unterkuenfte`, label: copy.navigation.accommodations },
+    { href: `${home}#firmen`, label: copy.navigation.business },
+    { href: `${home}#kontakt`, label: copy.navigation.contact },
   ];
 
   return (
     <header className={`site-header${open ? " menu-open" : ""}`}>
+      <a className="skip-link" href="#start" onClick={() => setOpen(false)}>
+        {copy.navigation.skipToContent}
+      </a>
       <div className="header-inner">
         <Link className="brand" href={locale === "de" ? "/" : `/${locale}`} onClick={() => setOpen(false)}>
           <span>{copy.common.brandTop}</span>
@@ -55,6 +75,7 @@ export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy 
         </Link>
 
         <button
+          ref={toggle}
           className="menu-toggle"
           type="button"
           aria-expanded={open}
@@ -72,18 +93,16 @@ export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy 
               {link.label}
             </Link>
           ))}
-          <Link className="button button-small button-light" href="#booking-search" onClick={() => setOpen(false)}>
-            {copy.navigation.book}
-          </Link>
-          <div className="language-switcher" aria-label={copy.navigation.languageLabel}>
+          <div className="language-switcher" role="group" aria-label={copy.navigation.languageLabel}>
             {localeLinks.map((item) => (
               <Link
                 key={item.locale}
-                href={item.href}
+                href={slug ? `${item.href === "/" ? "" : item.href}/${slug}` : item.href}
                 hrefLang={item.locale === "sr" ? "sr-Latn" : item.locale}
                 lang={item.locale === "sr" ? "sr-Latn" : item.locale}
                 aria-current={locale === item.locale ? "page" : undefined}
                 title={copy.common.localeNames[item.locale]}
+                aria-label={`${item.short} – ${copy.common.localeNames[item.locale]}`}
                 scroll={false}
                 onNavigate={() => {
                   setOpen(false);
@@ -94,6 +113,9 @@ export function SiteHeader({ locale, copy }: { locale: Locale; copy: HeaderCopy 
               </Link>
             ))}
           </div>
+          <Link className="button button-small button-dark" href="#booking-search" onClick={() => setOpen(false)}>
+            {copy.navigation.book} <span aria-hidden="true">↗</span>
+          </Link>
         </nav>
       </div>
     </header>

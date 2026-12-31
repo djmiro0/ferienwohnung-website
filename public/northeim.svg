@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" fill="none" stroke="#486054" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="tiles" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M1 0v4" stroke-width=".6"/>
+    </pattern>
+    <g id="house" fill="#faf7ef">
+      <path d="M0 0v-31l15-22h22l14 23V0z"/>
+      <path d="M15-53l15 22h21L37-53z" fill="url(#tiles)"/>
+      <path d="M0-31h30V0M15-52v21M7-41h15M0-17h51M5-29v10h5v-10zM19-29v10h5v-10zM5-13v8h5v-8zM18 0v-13h6V0M35-26v6m6-6v6m5-6v6M35-12v7m6-7v7m5-7v7M2-16l12 14m-1-14L2-3"/>
+    </g>
+    <g id="fir" fill="#faf7ef">
+      <path d="M0 0v-9l-10 2 7-11-6 2 7-12-5 2 6-14-3 2 4-16 5 17-3-3 6 14-5-2 7 12-6-2 7 11L0-9"/>
+      <path d="M0-40v31m0-5-6 5m6-12-5 4m5-10-4 4m4-8 4 5m-4 3 6 6m-6 2 7 5" stroke-width=".8"/>
+    </g>
+    <g id="grove">
+      <use href="#fir" transform="translate(-12 1) scale(.7)"/>
+      <use href="#fir" transform="scale(1 1.25)"/>
+      <use href="#fir" transform="translate(11 4) scale(.84)"/>
+    </g>
+  </defs>
+  <circle cx="613" cy="82" r="52" stroke="none" fill="#e1a174"/>
+  <g stroke-width="1.5">
+    <path d="M395 62q7-3 12 3 2-6 10-7m15-14q6 0 8 4 4-5 11-4m-5 27q6-3 10 1 4-6 11-6"/>
+  </g>
+  <g opacity=".55">
+    <path d="M0 67q39 1 70 15t70 13q47 2 70 15t46 6q83-40 117-30t96 20q46 8 83-1t85-23q59-7 91 6T840 61V200H0z" fill="#e4e6d9"/>
+    <path d="M0 74q24-2 67 15t78 14m118 19q53-25 90-29t103 21m174-27q36-8 78 1M9 85l55 15M290 120l54-20m-36 19 43-16m-24 13 30-10"/>
+  </g>
+  <path d="M0 91q94 17 158 39t104-2q52-22 115-10t104 19q142-3 230-38t129-29v130H0z" fill="#f3f2e7"/>
+  <path d="M0 92q55 12 90 26t119 24m39-1q76-32 159-8m-129 6q49-13 80-9m297-5q125-39 185-44m-150 42q86-28 138-31" opacity=".7"/>
+  <g opacity=".8">
+    <use href="#grove" transform="translate(273 158) scale(.45)"/>
+    <use href="#grove" transform="translate(301 155) scale(.6)"/>
+    <use href="#grove" transform="translate(329 155) scale(.36)"/>
+    <use href="#grove" transform="translate(701 146) scale(.83)"/>
+    <use href="#grove" transform="translate(735 140) scale(.6)"/>
+    <use href="#grove" transform="translate(786 129) scale(.95)"/>
+    <path d="M0 156q130 24 249 0t194-8q130 36 246-3t151-25v80H0z" fill="#dbe1d2"/>
+  </g>
+  <g stroke-width="1.4">
+    <use href="#house" transform="translate(416 177) scale(.93)"/>
+    <use href="#house" transform="translate(462 176) scale(.83)"/>
+    <path d="M512 166v-62l36-37 47 37v62z" fill="#faf7ef"/>
+    <path d="M548 67h38l34 42h-25z" fill="url(#tiles)"/>
+    <path d="M595 109h25v53h-25zM566 146v-28q4-11 8 0v28zm15 0v-28q4-11 8 0v28z" fill="#faf7ef"/>
+    <path d="M519 150V80h30v70M515 80l8-21 11-44 10 44 9 21z" fill="#faf7ef"/>
+    <path d="M534 15l4 44 8 21h7l-9-21zm0 0v-9m-4 4h8M519 85h30m-30 24h30m-24 19v-12m5 12v-12m10 12v-12m5 12v-12"/>
+    <circle cx="534" cy="97" r="7"/>
+    <path d="M534 92v5l-4 2"/>
+    <use href="#house" transform="translate(493 183) scale(.96)"/>
+    <use href="#house" transform="translate(540 181) scale(.73)"/>
+    <use href="#house" transform="translate(579 181) scale(.68)"/>
+    <use href="#house" transform="translate(612 172) scale(.96)"/>
+    <use href="#house" transform="translate(655 174) scale(.69)"/>
+    <use href="#grove" transform="translate(390 182) scale(.86)"/>
+    <use href="#grove" transform="translate(481 189) scale(.74)"/>
+    <use href="#grove" transform="translate(710 168) scale(.78)"/>
+  </g>
+  <path d="M-10 112Q69 100 130 140t139 26q82-27 188 3t210-6q110-41 190-20v67H-10z" fill="#e8ebdd"/>
+  <path d="M0 129q106-4 193 64m-193-53q92 3 164 59m-164-43q78 0 125 46M283 168q50-15 129 1m-122 5q47-12 103-1m213 15q164-56 234-34"/>
+  <use href="#grove" transform="translate(47 144) scale(1.33)"/>
+  <use href="#grove" transform="translate(9 128) scale(1.65)"/>
+  <use href="#grove" transform="translate(86 156) scale(.8)"/>
+  <use href="#grove" transform="translate(752 168) scale(1.12)"/>
+  <use href="#grove" transform="translate(821 168) scale(1.65)"/>
+  <path d="M0 127q65 2 138 43t180 18q83-24 210-1t175-15q74-29 137-13v41H0z" fill="#c6d0bf"/>
+  <path d="M0 139q66 3 126 36t138 23m-264-51q55 4 111 33m-111-21q34-1 77 17m223 20q95-32 202 0m-171 1q75-20 142 0m185 3q82-39 182-33m-151 33q81-33 151-23m-101 23q55-22 101-13"/>
+</svg>

@@ -2,9 +2,9 @@
   "locale": "sr",
   "htmlLang": "sr-Latn",
   "metadata": {
-    "title": "Ferienwohnungen Northeim | Rezervišite direktno",
+    "title": "Apartmani u Northeimu za odmor i radnike – direktna rezervacija",
     "description": "Rezervišite City Tiny House ili Ferienwohnung Langenholtensen u Northeimu direktno, uz dostupnost uživo, parking, Wi-Fi i račun na firmu.",
-    "ogTitle": "Ferienwohnungen Northeim – rezervišite direktno i bez posrednika",
+    "ogTitle": "Apartmani u Northeimu za odmor i radnike – direktna rezervacija",
     "ogDescription": "Dva mirna smeštaja u Northeimu za odmor, poslovna putovanja i duže boravke."
   },
   "common": {
@@ -23,6 +23,7 @@
   },
   "navigation": {
     "label": "Glavna navigacija",
+    "skipToContent": "Pređi na glavni sadržaj",
     "accommodations": "Smeštaj",
     "business": "Kompanije i monteri",
     "contact": "Kontakt",
@@ -33,19 +34,13 @@
   },
   "hero": {
     "eyebrow": "Direktna rezervacija · bez provizije portala",
-    "titlePrimary": "Ferienwohnungen",
-    "titleSecondary": "Northeim",
-    "lead": "Dva mirna smeštaja za kratke odmore, poslovna putovanja i duže boravke – uz ličan kontakt i direktnu rezervaciju.",
-    "discover": "Pogledajte smeštaj",
-    "benefitsLabel": "Prednosti na prvi pogled",
-    "benefits": [
-      "2 smeštaja",
-      "Samostalni check-in",
-      "Parking i Wi-Fi uključeni",
-      "Račun na firmu"
-    ]
+    "intro": "Apartmani za odmor i radnike u",
+    "location": "Northeimu",
+    "lead": "Izaberite City Tiny House kod stanice ili apartman u zelenilu Langenholtensena. Oba imaju parking, Wi-Fi i samostalnu prijavu.",
+    "discover": "Pogledajte smeštaj"
   },
   "bookingSearch": {
+    "selectDate": "Izaberite datum",
     "ariaLabel": "Pretraga dostupnosti",
     "arrival": "Dolazak",
     "departure": "Odlazak",
@@ -95,6 +90,9 @@
     "items": [
       {
         "id": "tiny-house",
+        "pageTitle": "City Tiny House u Northeimu",
+        "layout": "U kući u dvorištu ima mesta za najviše četiri osobe. Stepenice vode do galerije sa bračnim krevetom. U dnevnoj sobi je sofa na razvlačenje. Doručkujte za trpezarijskim stolom ili na terasi u vrtu.",
+        "directions": "Od železničke stanice u Northeimu do kuće u ulici Akazienstraße 9 ima oko 200 m. Sa auto-puta A7 skrenite na izlazu Northeim-West i pratite put B241 prema stanici. Parking je pored kuće. Od 14 časova možete ući pomoću šifre iz potvrde rezervacije.",
         "name": "City Tiny House",
         "eyebrow": "Northeim · Akazienstraße 9",
         "headline": "U centru. Potpuno privatno.",
@@ -148,6 +146,9 @@
       },
       {
         "id": "langenholtensen",
+        "pageTitle": "Ferienwohnung Langenholtensen u Northeimu",
+        "layout": "Apartman prima do pet gostiju. U jednoj spavaćoj sobi je bračni krevet, a u drugoj krevet za jednu osobu. U dnevnoj sobi su trpezarijski sto i sofa na razvlačenje. Posle izleta možete se odmoriti na terasi ili uživati u kupanju u kadi.",
+        "directions": "Od stanice krenite ka severoistoku grada do adrese Brunsteiner Straße 75. Do centra i auto-puta A7 ima nekoliko minuta vožnje. U dvorištu su natkriveno parking mesto i dodatno mesto za automobil. Samostalna prijava je od 15 časova.",
         "name": "Ferienwohnung Langenholtensen",
         "eyebrow": "Northeim-Langenholtensen · Brunsteiner Straße",
         "headline": "Više prostora. Mnogo mira.",
@@ -217,6 +218,10 @@
     "photoCount": "Fotografija {current} od {total}"
   },
   "business": {
+    "pageTitle": "Smeštaj za radnike i firme u Northeimu",
+    "planning": "Radite u različitim smenama? Apartman u Langenholtensenu ima dve odvojene spavaće sobe. Ako dolazite vozom, City Tiny House je na samo 200 m od stanice. U oba smeštaja možete sami pripremati obroke.",
+    "travel": "Od Langenholtensena do auto-puta A7 ima nekoliko minuta vožnje. U City Tiny House možete samostalno ući od 14 časova, a u apartman u Langenholtensenu od 15 časova. Za račun na firmu pošaljite nam adresu za fakturisanje, datume boravka i broj gostiju.",
+    "teamTitle": "Koji apartman odgovara vašem timu?",
     "eyebrow": "Za kompanije i montere",
     "title": "Stignite, radite, odmorite se.",
     "intro": "Oba smeštaja pogodna su za poslovne putnike, montere i duže projekte u regionu. Dolazak u poslednjem trenutku takođe je moguć, u zavisnosti od raspoloživosti.",
@@ -230,6 +235,7 @@
     "mailSubject": "Upit za poslovni boravak"
   },
   "booking": {
+    "priceNote": "Cena noćenja zavisi od datuma i broja gostiju. Završno čišćenje je uključeno u ukupnu cenu. Deca do navršene četvrte godine borave besplatno. Izaberite datume da vidite ukupnu cenu i dostupnost.",
     "cancellation": "Besplatno otkazivanje do 3 dana pre dolaska",
     "eyebrow": "Direktna rezervacija",
     "titleLines": ["Izaberite datume.", "Rezervišite direktno."],
@@ -241,12 +247,42 @@
     "fallbackSuffix": "."
   },
   "location": {
+    "region": "Od Northeima do Göttingena vozom ili automobilom putuje se oko 20 minuta. Do mesta Bad Grund u planinama Harz ima oko 30 km vožnje od Northeima, u zavisnosti od rute.",
     "eyebrow": "Northeim i okolina",
     "titleLines": ["Dobra povezanost.", "Jednostavan dolazak."],
     "facts": [
       { "value": "200 m", "label": "od objekta City Tiny House do stanice Northeim" },
       { "value": "oko 20 min", "label": "do Göttingena vozom ili automobilom" },
       { "value": "Nekoliko minuta", "label": "od Langenholtensena do centra i autoputa A7" }
+    ]
+  },
+  "faq": {
+    "title": "Česta pitanja",
+    "items": [
+      {
+        "question": "Gde mogu da parkiram?",
+        "answer": "Uz City Tiny House obezbeđeno je parking mesto. U Langenholtensenu su na raspolaganju natkriveno mesto i još jedno mesto u dvorištu."
+      },
+      {
+        "question": "Da li je Wi-Fi besplatan?",
+        "answer": "Da, Wi-Fi je uključen u cenu u oba smeštaja."
+      },
+      {
+        "question": "Da li izdajete račun na firmu?",
+        "answer": "Da, na zahtev izdajemo račun na adresu vaše firme."
+      },
+      {
+        "question": "Kako se obavljaju prijava i odjava?",
+        "answer": "Za samostalan ulazak koristite šifru iz potvrde rezervacije. U City Tiny House prijava je od 14 časova, a odjava do 11 časova. U Langenholtensenu prijava je od 15 časova, a odjava do 12 časova."
+      },
+      {
+        "question": "Da li su dozvoljeni kućni ljubimci?",
+        "answer": "Ne, kućni ljubimci nisu dozvoljeni ni u jednom smeštaju."
+      },
+      {
+        "question": "Koliko gostiju može da boravi u smeštaju?",
+        "answer": "City Tiny House prima do četiri gosta, a Ferienwohnung Langenholtensen do pet. Oba smeštaja imaju sofu na razvlačenje u dnevnoj sobi."
+      }
     ]
   },
   "contact": {
@@ -335,7 +371,7 @@
         },
         {
           "title": "2. Hosting",
-          "body": "Ovu internet stranicu hostuje Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, SAD. Prilikom otvaranja stranice, hosting provajder u serverskim evidencijama obrađuje tehnički neophodne podatke (IP adresu, datum i vreme, otvorenu stranicu i tip pregledača) kako bi isporučio i zaštitio internet stranicu. Pravni osnov je član 6. stav 1. tačka f GDPR-a (legitimni interes za bezbednu i funkcionalnu internet stranicu). Netlify je sertifikovan u okviru EU-US Data Privacy Framework-a."
+          "body": "Ovu internet stranicu hostuje Vercel Inc., SAD. Prilikom otvaranja stranice, hosting provajder u serverskim evidencijama obrađuje tehnički neophodne podatke (IP adresu, datum i vreme, otvorenu stranicu i tip pregledača) kako bi isporučio i zaštitio internet stranicu. Pravni osnov je član 6. stav 1. tačka f GDPR-a (legitimni interes za bezbednu i funkcionalnu internet stranicu)."
         },
         {
           "title": "3. Smoobu sistem za rezervacije",
@@ -347,14 +383,14 @@
         },
         {
           "title": "5. Kolačići i praćenje",
-          "body": "Mi sami ne koristimo analitičke niti oglasne servise. U ugrađenom delu za rezervacije Smoobu može postaviti tehnički neophodne kolačiće potrebne za pretragu i obradu rezervacije."
+          "body": "Za statistiku pregleda stranica i broja posetilaca koristimo Vercel Web Analytics bez analitičkih kolačića. Identifikator posetioca menja se svakog dana. Vercel Speed Insights meri vreme učitavanja i druge pokazatelje performansi. Radi poboljšanja sajta obrađuju se podaci o posećenoj stranici, tipu uređaja, pregledaču i zemlji. Smoobu može postaviti tehnički neophodne kolačiće za pretragu i rezervaciju."
         },
         {
           "title": "6. Vaša prava",
           "body": "Imate pravo na pristup, ispravku, brisanje, ograničenje obrade, prenosivost podataka i prigovor na obradu zasnovanu na članu 6. stavu 1. tački f GDPR-a. Za ostvarivanje ovih prava obratite se na gore navedenu adresu. Takođe možete podneti pritužbu nadležnom organu za zaštitu podataka, na primer Povereniku za zaštitu podataka savezne pokrajine Donja Saksonija."
         }
       ],
-      "updated": "Ažurirano: novembar 2026."
+      "updated": "Ažurirano: decembar 2026."
     }
   }
 }

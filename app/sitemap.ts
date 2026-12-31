@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 import { languageAlternates, localizedPath, locales } from "@/lib/i18n";
+import { siteUrl as baseUrl, staySlugs } from "@/lib/stays";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://ferienwohnungen-northeim.com";
   const pages = [
     { path: "/", changeFrequency: "weekly" as const, priority: 1 },
+    ...staySlugs.map((path) => ({ path, changeFrequency: "monthly" as const, priority: 0.9 })),
     { path: "/impressum", changeFrequency: "yearly" as const, priority: 0.2 },
     { path: "/datenschutz", changeFrequency: "yearly" as const, priority: 0.2 },
   ];

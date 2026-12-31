@@ -4,6 +4,7 @@ import { FormEvent, useEffect, useRef, useState } from "react";
 
 type BookingSearchCopy = {
   ariaLabel: string;
+  selectDate: string;
   arrival: string;
   departure: string;
   guests: string;
@@ -20,6 +21,20 @@ type BookingSearchCopy = {
   minStayHint: string;
   loading: string;
 };
+
+const icons = {
+  calendar: "M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM3 10h18M8 3v4m8-4v4",
+  guests: "M15 21v-2a6 6 0 0 0-12 0v2M9 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 1 0 0 7Zm6-7a3.5 3.5 0 0 1 0 7m2 3a6 6 0 0 1 4 6v2",
+  house: "M2 11 12 3l10 8M5 9v12h5v-7h4v7h5V9",
+};
+
+function FieldIcon({ name }: { name: keyof typeof icons }) {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+      <path d={icons[name]} />
+    </svg>
+  );
+}
 
 const bookingUrl = "https://booking.smoobu.com/9A1852331";
 
@@ -43,13 +58,16 @@ function localToday() {
   return `${year}-${month}-${day}`;
 }
 
-export function HeroBookingSearch({ copy }: { copy: BookingSearchCopy }) {
+export function HeroBookingSearch({ copy, initialApartment = "" }: {
+  copy: BookingSearchCopy;
+  initialApartment?: string;
+}) {
   const arrivalInput = useRef<HTMLInputElement>(null);
   const departureInput = useRef<HTMLInputElement>(null);
   const [arrival, setArrival] = useState("");
   const [departure, setDeparture] = useState("");
   const [guests, setGuests] = useState("2");
-  const [apartmentId, setApartmentId] = useState("");
+  const [apartmentId, setApartmentId] = useState(initialApartment);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
@@ -87,21 +105,26 @@ export function HeroBookingSearch({ copy }: { copy: BookingSearchCopy }) {
   return (
     <form id="booking-search" className="hero-booking-search" aria-label={copy.ariaLabel} onSubmit={handleSubmit}>
       <label>
+        <FieldIcon name="calendar" />
         <span>{copy.arrival}</span>
         <input
           type="date"
           name="arrival"
+          data-empty={!arrival}
           ref={arrivalInput}
           value={arrival}
           onChange={(event) => handleArrival(event.target.value)}
           required
         />
+        <span className="date-prompt" aria-hidden="true">{copy.selectDate}</span>
       </label>
       <label>
+        <FieldIcon name="calendar" />
         <span>{copy.departure}</span>
         <input
           type="date"
           name="departure"
+          data-empty={!departure}
           ref={departureInput}
           value={departure}
           onChange={(event) => {
@@ -110,8 +133,10 @@ export function HeroBookingSearch({ copy }: { copy: BookingSearchCopy }) {
           }}
           required
         />
+        <span className="date-prompt" aria-hidden="true">{copy.selectDate}</span>
       </label>
       <label>
+        <FieldIcon name="guests" />
         <span>{copy.guests}</span>
         <select name="guests" value={guests} onChange={(event) => setGuests(event.target.value)}>
           {[1, 2, 3, 4, 5].map((count) => (
@@ -122,6 +147,7 @@ export function HeroBookingSearch({ copy }: { copy: BookingSearchCopy }) {
         </select>
       </label>
       <label>
+        <FieldIcon name="house" />
         <span>{copy.accommodation}</span>
         <select
           name="apartmentId"
@@ -137,7 +163,7 @@ export function HeroBookingSearch({ copy }: { copy: BookingSearchCopy }) {
         <span>{loading ? copy.loading : copy.submit}</span>
         <span aria-hidden="true">↗</span>
       </button>
-      <div className="booking-search-status" aria-live="polite">
+      <div className="booking-search-status" data-error={!!error} aria-live="polite">
         {error || copy.minStayHint}
       </div>
     </form>

@@ -15,7 +15,7 @@ export function LegalPage({
   const legal = messages.legal;
 
   return (
-    <main className="legal-page">
+    <main className="legal-page" lang={messages.htmlLang}>
       <div className="legal-shell">
         <div className="legal-topbar">
           <Link className="legal-back" href={localizedPath(locale)}>← {legal.back}</Link>
@@ -25,6 +25,8 @@ export function LegalPage({
                 key={item}
                 href={localizedPath(item, path)}
                 hrefLang={item === "sr" ? "sr-Latn" : item}
+                lang={item === "sr" ? "sr-Latn" : item}
+                aria-label={`${item.toUpperCase()} – ${messages.common.localeNames[item]}`}
                 aria-current={locale === item ? "page" : undefined}
               >
                 {item.toUpperCase()}

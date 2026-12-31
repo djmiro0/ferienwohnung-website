@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getMessages, localizedPath, locales, type Locale } from "@/lib/i18n";
 
 export function TermsPage({ locale }: { locale: Locale }) {
-  const { legal, navigation, footer, htmlLang } = getMessages(locale);
+  const { common, legal, navigation, footer, htmlLang } = getMessages(locale);
   const { terms } = legal;
 
   return (
@@ -16,6 +16,8 @@ export function TermsPage({ locale }: { locale: Locale }) {
                 key={item}
                 href={localizedPath(item, "/agb")}
                 hrefLang={getMessages(item).htmlLang}
+                lang={getMessages(item).htmlLang}
+                aria-label={`${item.toUpperCase()} – ${common.localeNames[item]}`}
                 aria-current={locale === item ? "page" : undefined}
               >
                 {item.toUpperCase()}

@@ -2,9 +2,9 @@
   "locale": "en",
   "htmlLang": "en",
   "metadata": {
-    "title": "Ferienwohnungen Northeim | Book Direct",
+    "title": "Holiday apartments & contractor accommodation in Northeim",
     "description": "Book the City Tiny House or Ferienwohnung Langenholtensen in Northeim direct, with live availability, parking, Wi-Fi and company invoices.",
-    "ogTitle": "Ferienwohnungen Northeim – book direct and stay with confidence",
+    "ogTitle": "Holiday apartments & contractor accommodation in Northeim",
     "ogDescription": "Two peaceful places to stay in Northeim for holidays, business trips and longer visits."
   },
   "common": {
@@ -23,6 +23,7 @@
   },
   "navigation": {
     "label": "Main navigation",
+    "skipToContent": "Skip to main content",
     "accommodations": "Apartments",
     "business": "Business stays",
     "contact": "Contact",
@@ -33,19 +34,13 @@
   },
   "hero": {
     "eyebrow": "Book direct · no portal fees",
-    "titlePrimary": "Ferienwohnungen",
-    "titleSecondary": "Northeim",
-    "lead": "Two peaceful places for short breaks, business travel and longer stays – booked personally and direct.",
-    "discover": "Explore the apartments",
-    "benefitsLabel": "Benefits at a glance",
-    "benefits": [
-      "2 apartments",
-      "Self check-in",
-      "Parking & Wi-Fi included",
-      "Company invoices"
-    ]
+    "intro": "Holiday apartments & contractor stays in",
+    "location": "Northeim",
+    "lead": "Stay at the City Tiny House near the station or in leafy Langenholtensen. Both include parking, Wi-Fi and self check-in.",
+    "discover": "Explore the apartments"
   },
   "bookingSearch": {
+    "selectDate": "Select date",
     "ariaLabel": "Search availability",
     "arrival": "Check-in",
     "departure": "Check-out",
@@ -95,6 +90,9 @@
     "items": [
       {
         "id": "tiny-house",
+        "pageTitle": "City Tiny House near Northeim station",
+        "layout": "This courtyard house sleeps up to four. Stairs lead to a double bed in the sleeping loft, and the living room sofa folds out into a bed. Have breakfast at the dining table or outside on the garden terrace.",
+        "directions": "Northeim station is about 200 m from Akazienstraße 9. From the A7, take the Northeim-West exit and follow the B241 towards the station. Parking is available at the house. From 2 pm you can let yourself in with the code in your booking confirmation.",
         "name": "City Tiny House",
         "eyebrow": "Northeim · Akazienstraße 9",
         "headline": "Central location. All to yourself.",
@@ -148,6 +146,9 @@
       },
       {
         "id": "langenholtensen",
+        "pageTitle": "Langenholtensen holiday apartment in Northeim",
+        "layout": "The apartment sleeps up to five. One bedroom has a double bed and the other a single bed. The living room has a dining table and a sofa bed. After a day out, relax on the terrace or take a bath.",
+        "directions": "From the station, head north-east to Brunsteiner Straße 75. The town centre and the A7 are a few minutes away by car. There is a carport and a second parking space in the courtyard. Self check-in starts at 3 pm.",
         "name": "Ferienwohnung Langenholtensen",
         "eyebrow": "Northeim-Langenholtensen · Brunsteiner Straße",
         "headline": "More space. Plenty of peace.",
@@ -217,6 +218,10 @@
     "photoCount": "Photo {current} of {total}"
   },
   "business": {
+    "pageTitle": "Contractor accommodation in Northeim",
+    "planning": "Working different shifts? Langenholtensen has two separate bedrooms. For colleagues travelling by train, the City Tiny House is just 200 m from the station. Both properties have kitchens so you can cook after work.",
+    "travel": "The A7 is a short drive from Langenholtensen. Self check-in starts at 2 pm at the Tiny House and 3 pm in Langenholtensen. For a company invoice, please send us your billing address, dates and number of guests.",
+    "teamTitle": "Which apartment suits your team?",
     "eyebrow": "For companies & contractors",
     "title": "Arrive, work, unwind.",
     "intro": "Both apartments are well suited to business travellers, contractors and longer projects in the region. Last-minute arrivals are also possible, subject to availability.",
@@ -230,6 +235,7 @@
     "mailSubject": "Business stay enquiry"
   },
   "booking": {
+    "priceNote": "Nightly rates depend on your dates and group size. The total includes final cleaning. Children aged three and under stay free. Select your dates to see availability and the full price.",
     "cancellation": "Free cancellation up to 3 days before arrival",
     "eyebrow": "Direct booking",
     "titleLines": ["Choose your dates.", "Book direct."],
@@ -241,12 +247,42 @@
     "fallbackSuffix": "."
   },
   "location": {
+    "region": "Göttingen is about 20 minutes from Northeim by train or car. Bad Grund in the Harz mountains is around 30 km from Northeim by road, depending on the route.",
     "eyebrow": "Northeim & surroundings",
     "titleLines": ["Well connected.", "Easy to reach."],
     "facts": [
       { "value": "200 m", "label": "from the City Tiny House to Northeim station" },
       { "value": "about 20 min", "label": "to Göttingen by train or car" },
       { "value": "A few minutes", "label": "from Langenholtensen to the town centre and A7" }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Where can I park?",
+        "answer": "The City Tiny House includes a parking space. Langenholtensen has a carport and a second space in the courtyard."
+      },
+      {
+        "question": "Is Wi-Fi free?",
+        "answer": "Yes, both properties include Wi-Fi at no extra charge."
+      },
+      {
+        "question": "Can you issue a company invoice?",
+        "answer": "Yes, we can issue an invoice to your company’s billing address on request."
+      },
+      {
+        "question": "How do check-in and check-out work?",
+        "answer": "Use the code in your booking confirmation to let yourself in. At the City Tiny House, check in from 2 pm and check out by 11 am. In Langenholtensen, check in from 3 pm and check out by noon."
+      },
+      {
+        "question": "Are pets allowed?",
+        "answer": "No, neither property allows pets."
+      },
+      {
+        "question": "How many guests can stay?",
+        "answer": "The City Tiny House sleeps up to four and Ferienwohnung Langenholtensen up to five. Both have a sofa bed in the living room."
+      }
     ]
   },
   "contact": {
@@ -335,7 +371,7 @@
         },
         {
           "title": "2. Hosting",
-          "body": "This website is hosted by Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA. When you access the website, the hosting provider processes technically necessary data (IP address, date and time, page requested and browser type) in server log files in order to deliver and secure the website. The legal basis is Article 6(1)(f) GDPR (legitimate interest in a secure and functional website). Netlify is certified under the EU-US Data Privacy Framework."
+          "body": "This website is hosted by Vercel Inc., USA. When you access the website, the hosting provider processes technically necessary data (IP address, date and time, page requested and browser type) in server log files in order to deliver and secure the website. The legal basis is Article 6(1)(f) GDPR (legitimate interest in a secure and functional website)."
         },
         {
           "title": "3. Smoobu booking system",
@@ -347,14 +383,14 @@
         },
         {
           "title": "5. Cookies and tracking",
-          "body": "We do not use analytics or advertising services ourselves. Within the embedded booking area, Smoobu may set technically necessary cookies required for searching and processing a booking."
+          "body": "We use Vercel Web Analytics to measure page views and visitor numbers without analytics cookies. The visitor identifier changes daily. Vercel Speed Insights measures loading times and other performance metrics. This involves processing the page visited, device type, browser and country to help us improve the site. Smoobu may set essential cookies for searches and bookings."
         },
         {
           "title": "6. Your rights",
           "body": "You have the right to access, rectification, erasure, restriction of processing, data portability and to object to processing based on Article 6(1)(f) GDPR. To exercise these rights, please contact the address above. You may also lodge a complaint with a data protection supervisory authority, for example the State Commissioner for Data Protection of Lower Saxony."
         }
       ],
-      "updated": "Last updated: November 2026"
+      "updated": "Last updated: December 2026"
     }
   }
 }

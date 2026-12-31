@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import type { Locale, Messages } from "@/lib/i18n";
 import { getMessages, languageAlternates, localizedPath } from "@/lib/i18n";
 import { getPhotos } from "@/lib/photos";
+import { getStay, siteUrl, type StaySlug } from "@/lib/stays";
 
-const siteUrl = "https://ferienwohnungen-northeim.com";
 const localeMap: Record<Locale, string> = {
   de: "de_DE",
   en: "en_GB",
@@ -13,13 +13,6 @@ const localeMap: Record<Locale, string> = {
 export const rootMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: "Ferienwohnungen Northeim",
-  keywords: [
-    "Ferienwohnung Northeim",
-    "Unterkunft Northeim",
-    "Monteurzimmer Northeim",
-    "City Tiny House Northeim",
-    "Ferienwohnung Langenholtensen",
-  ],
   icons: { icon: "/icon.svg" },
 };
 
@@ -56,6 +49,26 @@ export function createHomeMetadata(locale: Locale, messages: Messages): Metadata
       description: messages.metadata.ogDescription,
       images: [hero.src],
     },
+  };
+}
+
+export function createStayMetadata(locale: Locale, slug: StaySlug): Metadata {
+  const { path, title, description, image } = getStay(locale, slug);
+
+  return {
+    title,
+    description,
+    alternates: { canonical: path, languages: languageAlternates(slug) },
+    openGraph: {
+      title,
+      description,
+      url: path,
+      locale: localeMap[locale],
+      type: "website",
+      siteName: "Ferienwohnungen Northeim",
+      images: [{ url: image.src, alt: image.alt }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [image.src] },
   };
 }
 

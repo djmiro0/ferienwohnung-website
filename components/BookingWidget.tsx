@@ -22,25 +22,28 @@ type BookingCopy = {
 };
 
 export function BookingWidget({ copy }: { copy: BookingCopy }) {
-  const [failed, setFailed] = useState(false);
+  const [status, setStatus] = useState<"loading" | "ready" | "failed">("loading");
 
   const initialize = useCallback(() => {
     const container = document.querySelector<HTMLDivElement>("#smoobu-booking-widget");
-    if (!container || container.querySelector("iframe") || !window.BookingToolIframe) return;
+    if (!container || !window.BookingToolIframe) return setStatus("failed");
 
-    container.replaceChildren();
-    window.BookingToolIframe.initialize({
-      url: "https://login.smoobu.com/de/booking-tool/iframe/1852331?apartmentGroups[]=3464021&apartmentGroups[]=3526331",
-      baseUrl: "https://login.smoobu.com",
-      target: "#smoobu-booking-widget",
-    });
+    if (!container.querySelector("iframe")) {
+      window.BookingToolIframe.initialize({
+        url: "https://login.smoobu.com/de/booking-tool/iframe/1852331?apartmentGroups[]=3464021&apartmentGroups[]=3526331",
+        baseUrl: "https://login.smoobu.com",
+        target: "#smoobu-booking-widget",
+      });
+    }
+    setStatus("ready");
   }, []);
 
   return (
     <div className="booking-widget-shell">
-      <div id="smoobu-booking-widget" className="booking-widget" aria-live="polite">
-        {!failed && <p className="booking-loading">{copy.loading}</p>}
-        {failed && <p>{copy.failed}</p>}
+      <div className="booking-widget" aria-live="polite">
+        {status === "loading" && <p className="booking-loading">{copy.loading}</p>}
+        {status === "failed" && <p>{copy.failed}</p>}
+        <div id="smoobu-booking-widget" />
       </div>
 
       <Script
@@ -48,7 +51,7 @@ export function BookingWidget({ copy }: { copy: BookingCopy }) {
         src="https://login.smoobu.com/js/Settings/BookingToolIframe.js"
         strategy="lazyOnload"
         onReady={initialize}
-        onError={() => setFailed(true)}
+        onError={() => setStatus("failed")}
       />
 
       <p className="booking-fallback">

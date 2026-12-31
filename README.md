@@ -2,7 +2,7 @@
 
 Moderner, mobile-first Webauftritt für das **City Tiny House** und die
 **Ferienwohnung Langenholtensen**. Die Website wird mit Next.js gebaut und über
-Netlify bereitgestellt. Verfügbarkeit und Preise kommen ausschließlich aus dem
+Vercel bereitgestellt. Verfügbarkeit und Preise kommen ausschließlich aus dem
 eingebetteten Smoobu-Buchungssystem.
 
 ## Technik
@@ -14,7 +14,7 @@ eingebetteten Smoobu-Buchungssystem.
 - `next/image` für responsive Bildoptimierung und moderne Ausgabeformate
 - Smoobu Booking Engine für Live-Preise und Live-Verfügbarkeit
 - Statische SEO-Seiten, Sitemap, Robots-Datei und `LodgingBusiness` JSON-LD
-- Keine Analytics, externen Karten oder extern geladenen Webfonts
+- Vercel Web Analytics und Speed Insights auf Vercel, keine externen Karten oder Webfonts
 
 ## Lokale Entwicklung
 
@@ -83,7 +83,22 @@ Die sofort sichtbare Buchungssuche übergibt Anreise, Abreise, Gästezahl und
 optional die gewählte Unterkunft an Smoobu. Der vollständige Smoobu-Widget
 bleibt zusätzlich weiter unten auf der Seite eingebettet.
 
-## Deployment über GitHub und Netlify
+## Vercel und Google Search Console
+
+Die öffentliche Website läuft auf Vercel. Im Projekt unter **Analytics** die letzten
+sieben Tage auswählen und die Besucherzahl getrennt von den Seitenaufrufen prüfen.
+Die Besucherkennung wechselt täglich. Wiederkehrende Gäste können daher an
+verschiedenen Tagen mehrfach gezählt werden.
+
+Die Domain wird bei Cloudflare verwaltet. Für eine Domain-Property den von Google
+ausgestellten TXT-Eintrag unter `@` ergänzen und dauerhaft bestehen lassen.
+Nach dem Deployment die [Sitemap](https://ferienwohnungen-northeim.com/sitemap.xml)
+in der Search Console einreichen. Die vorhandene HTML-Verifizierung beibehalten.
+
+Die Adresskoordinaten in `lib/stays.ts` stammen von
+[© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright).
+
+## Alternative Bereitstellung über GitHub und Netlify
 
 1. Repository zu GitHub pushen.
 2. Im bestehenden Netlify-Projekt das GitHub-Repository unter Continuous

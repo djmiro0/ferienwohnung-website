@@ -1,32 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
+import { AccommodationDetails } from "@/components/AccommodationDetails";
 import { BookingWidget } from "@/components/BookingWidget";
 import { Gallery } from "@/components/Gallery";
 import { HeroBookingSearch } from "@/components/HeroBookingSearch";
+import { PropertyShowcase } from "@/components/PropertyShowcase";
 import { RevealObserver } from "@/components/RevealObserver";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { StructuredData } from "@/components/StructuredData";
 import type { Locale, Messages } from "@/lib/i18n";
 import { localizedPath } from "@/lib/i18n";
 import { getPhotos } from "@/lib/photos";
-
-const accommodationConfig = [
-  {
-    schemaId: "city-tiny-house",
-    address: {
-      streetAddress: "Akazienstraße 9",
-      postalCode: "37154",
-      addressLocality: "Northeim",
-    },
-  },
-  {
-    schemaId: "ferienwohnung-langenholtensen",
-    address: {
-      streetAddress: "Brunsteiner Straße 75",
-      postalCode: "37154",
-      addressLocality: "Northeim-Langenholtensen",
-    },
-  },
-];
+import { businessSlug, rentals } from "@/lib/stays";
 
 function Lines({ value }: { value: string[] }) {
   return value.map((line, index) => (
@@ -38,38 +24,20 @@ function Lines({ value }: { value: string[] }) {
 }
 
 export function HomePage({ locale, messages }: { locale: Locale; messages: Messages }) {
-  const homePath = localizedPath(locale);
   const { galleries, hero, business } = getPhotos(messages);
+  function slide(photo: typeof hero, index: number) {
+    return {
+      ...photo,
+      name: messages.accommodations.items[index].name,
+      href: localizedPath(locale, rentals[index].slug),
+    };
+  }
+
   const cancellationNote = (
     <p className="booking-cancellation">
       <Link href={localizedPath(locale, "/agb")}>{messages.booking.cancellation}</Link>
     </p>
   );
-  const jsonLd = messages.accommodations.items.map((accommodation, index) => {
-    const config = accommodationConfig[index];
-
-    return {
-      "@context": "https://schema.org",
-      "@type": "LodgingBusiness",
-      "@id": `https://ferienwohnungen-northeim.com/#${config.schemaId}`,
-      name: accommodation.name,
-      url: `https://ferienwohnungen-northeim.com${homePath === "/" ? "" : homePath}#${accommodation.id}`,
-      description: accommodation.summary,
-      image: `https://ferienwohnungen-northeim.com${galleries[index][0].src}`,
-      inLanguage: messages.htmlLang,
-      telephone: ["+49 172 8690737", "+49 151 22030572"],
-      address: {
-        "@type": "PostalAddress",
-        ...config.address,
-        addressCountry: "DE",
-      },
-      amenityFeature: [
-        { "@type": "LocationFeatureSpecification", name: "WLAN", value: true },
-        { "@type": "LocationFeatureSpecification", name: "Parkplatz", value: true },
-        { "@type": "LocationFeatureSpecification", name: "Nichtraucher-Unterkunft", value: true },
-      ],
-    };
-  });
 
   return (
     <>
@@ -79,33 +47,33 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
       />
       <RevealObserver />
 
-      <main id="start">
-        <section className="hero" aria-labelledby="hero-title">
-          <Image
-            className="hero-image"
-            src={hero.src}
-            alt={hero.alt}
-            fill
-            priority
-            quality={88}
-            sizes="100vw"
-          />
-          <div className="hero-shade" />
-          <div className="hero-content page-shell">
-            <p className="eyebrow hero-eyebrow">{messages.hero.eyebrow}</p>
-            <h1 id="hero-title">
-              <span className="hero-title-primary">{messages.hero.titlePrimary}</span>
-              <span>{messages.hero.titleSecondary}</span>
-            </h1>
-            <p className="hero-lead">{messages.hero.lead}</p>
-            <HeroBookingSearch copy={messages.bookingSearch} />
-            {cancellationNote}
-            <a className="hero-discover text-link text-link-light" href="#unterkuenfte">
-              {messages.hero.discover} <span aria-hidden="true">↓</span>
-            </a>
+      <main id="start" tabIndex={-1} lang={messages.htmlLang}>
+        <section className="home-hero" aria-labelledby="hero-title">
+          <div className="home-intro">
+            <div className="home-copy">
+              <h1 id="hero-title">
+                <span>{messages.hero.intro}</span>{" "}
+                {messages.hero.location}
+              </h1>
+              <p>{messages.hero.lead}</p>
+              <a className="hero-discover" href="#unterkuenfte">
+                {messages.hero.discover}
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v18m-8-8 8 8 8-8" />
+                </svg>
+              </a>
+            </div>
+            <PropertyShowcase
+              slides={[slide(hero, 0), slide(galleries[1][0], 1), slide(galleries[0][4], 0), slide(galleries[1][11], 1)]}
+              copy={messages.gallery}
+            />
           </div>
-          <div className="hero-meta page-shell" aria-label={messages.hero.benefitsLabel}>
-            {messages.hero.benefits.map((benefit) => <span key={benefit}>{benefit}</span>)}
+          <div className="home-booking">
+            <HeroBookingSearch copy={messages.bookingSearch} />
+            <div className="booking-notes">
+              <span>{messages.hero.eyebrow}</span>
+              {cancellationNote}
+            </div>
           </div>
         </section>
 
@@ -146,7 +114,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
                     <div>
                       <p className="eyebrow">{accommodation.eyebrow}</p>
                       <p className="accommodation-number">0{index + 1}</p>
-                      <h2>{accommodation.name}</h2>
+                      <h2><Link href={localizedPath(locale, rentals[index].slug)}>{accommodation.name}</Link></h2>
                     </div>
                     <div>
                       <h3>{accommodation.headline}</h3>
@@ -170,30 +138,11 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
                     />
                   </div>
 
-                  <div className="accommodation-details" data-reveal>
-                    <div className="accommodation-description">
-                      <p className="eyebrow">{messages.accommodations.stayEyebrow}</p>
-                      {accommodation.descriptions.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-                      <p>{messages.accommodations.petsPolicy}</p>
-                      <a className="button button-dark" href="#booking-search">
-                        {messages.accommodations.book} <span aria-hidden="true">↗</span>
-                      </a>
-                    </div>
-                    <div>
-                      <p className="detail-title">{messages.accommodations.amenitiesTitle}</p>
-                      <ul className="amenity-list">
-                        {accommodation.amenities.map((amenity) => <li key={amenity}>{amenity}</li>)}
-                      </ul>
-                    </div>
-                    <div>
-                      <p className="detail-title">{messages.accommodations.goodToKnow}</p>
-                      <dl className="stay-list">
-                        {accommodation.stay.map((item) => (
-                          <div key={item.term}><dt>{item.term}</dt><dd>{item.detail}</dd></div>
-                        ))}
-                      </dl>
-                    </div>
-                  </div>
+                  <AccommodationDetails
+                    accommodation={accommodation}
+                    messages={messages}
+                    detailsPath={localizedPath(locale, rentals[index].slug)}
+                  />
                 </div>
               </article>
             );
@@ -216,6 +165,9 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
             <ul>
               {messages.business.benefits.map((benefit) => <li key={benefit}>{benefit}</li>)}
             </ul>
+            <Link className="text-link business-link" href={localizedPath(locale, businessSlug)}>
+              {messages.business.pageTitle} →
+            </Link>
             <a
               className="button button-light"
               href={`mailto:info@ferienwohnungen-northeim.com?subject=${encodeURIComponent(messages.business.mailSubject)}`}
@@ -227,6 +179,7 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
 
         <section id="buchen" className="booking-section">
           <div className="booking-utility page-shell" data-reveal>
+            <p className="price-note">{messages.booking.priceNote}</p>
             <BookingWidget copy={messages.booking} />
             {cancellationNote}
           </div>
@@ -246,6 +199,18 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
           </div>
         </section>
 
+        <section className="page-shell direct-grid section-padding">
+          <h2>{messages.faq.title}</h2>
+          <div className="faq">
+            {messages.faq.items.map(({ question, answer }) => (
+              <details key={question}>
+                <summary>{question}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         <section id="kontakt" className="contact-section section-padding">
           <div className="page-shell contact-inner" data-reveal>
             <p className="eyebrow">{messages.contact.eyebrow}</p>
@@ -260,32 +225,8 @@ export function HomePage({ locale, messages }: { locale: Locale; messages: Messa
         </section>
       </main>
 
-      <footer className="site-footer">
-        <div className="page-shell footer-inner">
-          <Link className="footer-brand" href={homePath}>
-            {messages.common.brandTop} <strong>{messages.common.brandBottom}</strong>
-          </Link>
-          <p>{messages.footer.tagline}</p>
-          <div className="footer-bottom">
-            <span>{messages.footer.copyright}</span>
-            <nav aria-label={messages.footer.legalLabel}>
-              <Link href={localizedPath(locale, "/impressum")}>{messages.footer.imprint}</Link>
-              <Link href={localizedPath(locale, "/datenschutz")}>{messages.footer.privacy}</Link>
-              <Link href={localizedPath(locale, "/agb")}>{messages.legal.terms.metadataTitle}</Link>
-            </nav>
-          </div>
-        </div>
-      </footer>
-
-      <a className="mobile-booking-bar" href="#booking-search">
-        <span><small>{messages.mobileBooking.label}</small>{messages.mobileBooking.action}</span>
-        <span aria-hidden="true">↗</span>
-      </a>
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <SiteFooter locale={locale} messages={messages} />
+      <StructuredData locale={locale} messages={messages} />
     </>
   );
 }

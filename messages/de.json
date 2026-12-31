@@ -2,9 +2,9 @@
   "locale": "de",
   "htmlLang": "de",
   "metadata": {
-    "title": "Ferienwohnungen Northeim | Direkt buchen",
+    "title": "Ferienwohnung & Monteurwohnung Northeim – direkt buchen",
     "description": "City Tiny House und Ferienwohnung Langenholtensen in Northeim direkt buchen – mit Live-Verfügbarkeit, Parkplatz, WLAN und Rechnung für Firmen.",
-    "ogTitle": "Ferienwohnungen Northeim – direkt und persönlich buchen",
+    "ogTitle": "Ferienwohnung & Monteurwohnung Northeim – direkt buchen",
     "ogDescription": "Zwei ruhige Unterkünfte in Northeim für Urlaub, Geschäftsreisen und längere Aufenthalte."
   },
   "common": {
@@ -23,6 +23,7 @@
   },
   "navigation": {
     "label": "Hauptnavigation",
+    "skipToContent": "Zum Hauptinhalt",
     "accommodations": "Unterkünfte",
     "business": "Firmen & Monteure",
     "contact": "Kontakt",
@@ -33,19 +34,13 @@
   },
   "hero": {
     "eyebrow": "Direkt buchen · ohne Portalgebühren",
-    "titlePrimary": "Ferienwohnungen",
-    "titleSecondary": "Northeim",
-    "lead": "Zwei ruhige Unterkünfte für Kurztrips, Geschäftsreisen und längere Aufenthalte – persönlich und direkt gebucht.",
-    "discover": "Unterkünfte entdecken",
-    "benefitsLabel": "Vorteile auf einen Blick",
-    "benefits": [
-      "2 Unterkünfte",
-      "Self-Check-in",
-      "Parkplatz & WLAN inklusive",
-      "Rechnung für Firmen"
-    ]
+    "intro": "Ferienwohnungen & Monteurwohnungen in",
+    "location": "Northeim",
+    "lead": "Wohnen Sie im City Tiny House am Bahnhof oder im Grünen in Langenholtensen. Beide mit Parkplatz, WLAN und Self-Check-in.",
+    "discover": "Unterkünfte entdecken"
   },
   "bookingSearch": {
+    "selectDate": "Datum wählen",
     "ariaLabel": "Verfügbarkeit suchen",
     "arrival": "Anreise",
     "departure": "Abreise",
@@ -95,6 +90,9 @@
     "items": [
       {
         "id": "tiny-house",
+        "pageTitle": "City Tiny House in Northeim",
+        "layout": "Bis zu vier Gäste wohnen hier im Innenhof. Über die Treppe gelangen Sie zum Doppelbett auf der Schlafgalerie. Im Wohnzimmer lässt sich das Sofa zum Bett ausziehen. Frühstücken können Sie am Esstisch oder draußen auf der Gartenterrasse.",
+        "directions": "Vom Bahnhof Northeim sind es etwa 200 m zur Akazienstraße 9. Von der A7 nehmen Sie die Ausfahrt Northeim-West und folgen der B241 Richtung Bahnhof. Sie parken direkt an der Unterkunft. Ab 14 Uhr öffnen Sie das Haus mit dem Zugangscode aus Ihrer Buchungsbestätigung.",
         "name": "City Tiny House",
         "eyebrow": "Northeim · Akazienstraße 9",
         "headline": "Zentral wohnen. Ganz für sich.",
@@ -148,6 +146,9 @@
       },
       {
         "id": "langenholtensen",
+        "pageTitle": "Ferienwohnung Langenholtensen in Northeim",
+        "layout": "Bis zu fünf Gäste teilen sich den Wohnbereich mit Esstisch und Schlafsofa. Die beiden separaten Schlafzimmer sind mit einem Doppelbett und einem Einzelbett eingerichtet. Nach einem Ausflug können Sie auf der Terrasse sitzen oder ein Bad nehmen.",
+        "directions": "Die Wohnung liegt in der Brunsteiner Straße 75. Vom Bahnhof fahren Sie in den Nordosten von Northeim. Die Innenstadt und die A7 erreichen Sie mit dem Auto in wenigen Minuten. Im Hof stehen ein Carport und ein weiterer Stellplatz bereit. Der kontaktlose Check-in beginnt um 15 Uhr.",
         "name": "Ferienwohnung Langenholtensen",
         "eyebrow": "Northeim-Langenholtensen · Brunsteiner Straße",
         "headline": "Mehr Raum. Viel Ruhe.",
@@ -210,13 +211,17 @@
     "close": "Schließen",
     "closeLabel": "Fotoansicht schließen",
     "dialogLabel": "Fotoansicht",
-    "previous": "Zurück",
+    "previous": "Vorheriges Foto",
     "previousLabel": "Vorheriges Foto",
-    "next": "Weiter",
+    "next": "Nächstes Foto",
     "nextLabel": "Nächstes Foto",
     "photoCount": "Foto {current} von {total}"
   },
   "business": {
+    "pageTitle": "Monteurwohnung in Northeim für Firmen und Teams",
+    "planning": "Arbeiten Sie mit wechselnden Schichten? In Langenholtensen gibt es zwei getrennte Schlafzimmer. Wer mit der Bahn anreist, wohnt im City Tiny House nur 200 m vom Bahnhof entfernt. In beiden Küchen können Sie selbst kochen.",
+    "travel": "Von Langenholtensen sind es nur wenige Autominuten bis zur A7. Der Self-Check-in ist im Tiny House ab 14 Uhr und in Langenholtensen ab 15 Uhr möglich. Für eine Firmenrechnung nennen Sie uns bitte die Rechnungsanschrift, den Reisezeitraum und die Zahl der Gäste.",
+    "teamTitle": "Welche Wohnung passt zum Team?",
     "eyebrow": "Für Firmen & Monteure",
     "title": "Ankommen, arbeiten, abschalten.",
     "intro": "Beide Unterkünfte eignen sich für Geschäftsreisende, Monteure und längere Projekte in der Region. Auch kurzfristige Anreisen sind nach Verfügbarkeit möglich.",
@@ -230,6 +235,7 @@
     "mailSubject": "Firmenanfrage"
   },
   "booking": {
+    "priceNote": "Der Übernachtungspreis richtet sich nach Reisedaten und Gästezahl. Die Endreinigung ist im Gesamtpreis enthalten. Kinder bis einschließlich drei Jahre übernachten kostenlos. Wählen Sie Ihre Reisedaten, um den Gesamtpreis und freie Termine zu sehen.",
     "cancellation": "Kostenlose Stornierung bis 3 Tage vor Anreise",
     "eyebrow": "Direktreservierung",
     "titleLines": ["Reisedaten wählen.", "Direkt buchen."],
@@ -241,12 +247,42 @@
     "fallbackSuffix": "."
   },
   "location": {
+    "region": "Von Northeim nach Göttingen dauert die Fahrt mit der Bahn oder dem Auto etwa 20 Minuten. Bad Grund im Harz liegt je nach Route rund 30 Straßenkilometer von Northeim entfernt.",
     "eyebrow": "Northeim & Umgebung",
     "titleLines": ["Gut angebunden.", "Schnell angekommen."],
     "facts": [
       { "value": "200 m", "label": "vom City Tiny House zum Bahnhof Northeim" },
       { "value": "ca. 20 Min.", "label": "mit der Bahn oder dem Auto nach Göttingen" },
       { "value": "Wenige Minuten", "label": "von Langenholtensen zur Innenstadt und A7" }
+    ]
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Wo kann ich parken?",
+        "answer": "Am City Tiny House ist ein Parkplatz inklusive. In Langenholtensen gibt es einen Carport und einen weiteren Stellplatz im Hof."
+      },
+      {
+        "question": "Gibt es kostenloses WLAN?",
+        "answer": "Ja, in beiden Unterkünften ist WLAN im Preis enthalten."
+      },
+      {
+        "question": "Bekomme ich eine Rechnung für meine Firma?",
+        "answer": "Ja, wir stellen auf Wunsch eine Rechnung auf Ihre Firmenanschrift aus."
+      },
+      {
+        "question": "Wie funktionieren Check-in und Check-out?",
+        "answer": "Mit dem Code aus der Buchungsbestätigung reisen Sie selbstständig an. Im City Tiny House ist der Check-in ab 14 Uhr und der Check-out bis 11 Uhr möglich. In Langenholtensen können Sie ab 15 Uhr anreisen und bis 12 Uhr abreisen."
+      },
+      {
+        "question": "Sind Haustiere erlaubt?",
+        "answer": "Nein, in beiden Unterkünften sind Haustiere nicht erlaubt."
+      },
+      {
+        "question": "Wie viele Gäste können übernachten?",
+        "answer": "Das City Tiny House bietet Platz für bis zu vier Gäste, die Ferienwohnung Langenholtensen für bis zu fünf. In beiden Unterkünften gibt es ein Schlafsofa im Wohnzimmer."
+      }
     ]
   },
   "contact": {
@@ -335,7 +371,7 @@
         },
         {
           "title": "2. Hosting",
-          "body": "Diese Website wird bei Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, USA gehostet. Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Server-Logfiles, um die Website auszuliefern und abzusichern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionierenden Internetauftritt). Netlify ist unter dem EU-US Data Privacy Framework zertifiziert."
+          "body": "Diese Website wird bei Vercel Inc., USA gehostet. Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Server-Logfiles, um die Website auszuliefern und abzusichern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionierenden Internetauftritt)."
         },
         {
           "title": "3. Buchungssystem Smoobu",
@@ -347,14 +383,14 @@
         },
         {
           "title": "5. Cookies und Tracking",
-          "body": "Wir setzen selbst keine Analyse- oder Werbedienste ein. Im eingebetteten Buchungsbereich kann Smoobu technisch erforderliche Cookies setzen, die für Suche und Buchungsabwicklung benötigt werden."
+          "body": "Mit Vercel Web Analytics werten wir Seitenaufrufe und Besucherzahlen ohne Analyse-Cookies aus. Die Kennung zur Besucherzählung wechselt täglich. Vercel Speed Insights misst Ladezeiten und andere Leistungswerte. Dabei werden unter anderem die aufgerufene Seite, Gerätetyp, Browser und Land verarbeitet. Wir nutzen diese Daten, um die Website zu verbessern. Smoobu kann für die Suche und Buchung technisch erforderliche Cookies setzen."
         },
         {
           "title": "6. Ihre Rechte",
           "body": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wenden Sie sich dazu an die oben genannte Adresse. Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Landesbeauftragten für den Datenschutz Niedersachsen."
         }
       ],
-      "updated": "Stand: November 2026"
+      "updated": "Stand: Dezember 2026"
     }
   }
 }

@@ -1,17 +1,20 @@
 :root {
   color-scheme: light;
 
-  --palette-forest: #09251c;
-  --palette-ochre: #a55704;
-  --palette-peach: #f3d2af;
-  --palette-cream: #f8eadc;
+  --palette-forest: #173f36;
+  --palette-ochre: #ad4829;
+  --palette-peach: #eee6d6;
+  --palette-cream: #faf7ef;
   --white: #fff;
   --transparent: transparent;
 
+  --paper: var(--palette-cream);
+  --paper-line: color-mix(in srgb, var(--palette-forest) 18%, transparent);
+  --copper: var(--palette-ochre);
+  --sunlight: #f0bf8f;
   --forest: var(--palette-forest);
   --forest-deep: color-mix(in srgb, var(--forest), black 24%);
   --dark-raised: color-mix(in srgb, var(--forest), var(--palette-cream) 8%);
-  --dark-surface: color-mix(in srgb, var(--forest), var(--palette-cream) 13%);
   --cream: var(--palette-cream);
   --cream-light: color-mix(in srgb, var(--palette-cream), var(--white) 40%);
   --sand: var(--palette-peach);
@@ -21,25 +24,22 @@
   --ink: var(--forest);
   --muted: var(--muted-on-light);
   --muted-on-light: color-mix(in srgb, var(--forest), var(--palette-cream) 28%);
-  --surface: var(--white);
   --on-dark: var(--palette-cream);
   --on-accent: var(--white);
 
   --line: color-mix(in srgb, var(--ink) 20%, transparent);
-  --line-soft: color-mix(in srgb, var(--ink) 13%, transparent);
   --on-dark-line: rgba(255, 255, 255, 0.24);
   --on-dark-line-soft: rgba(255, 255, 255, 0.18);
   --on-dark-line-strong: rgba(255, 255, 255, 0.38);
   --on-dark-border: rgba(255, 255, 255, 0.5);
-  --on-dark-control-border: rgba(255, 255, 255, 0.35);
   --on-dark-soft: rgba(255, 255, 255, 0.84);
   --on-dark-copy: rgba(255, 255, 255, 0.75);
   --on-dark-muted: rgba(255, 255, 255, 0.62);
   --on-dark-faint: rgba(255, 255, 255, 0.55);
   --on-dark-hover: rgba(255, 255, 255, 0.1);
 
-  --header-background: color-mix(in srgb, var(--forest) 90%, transparent);
-  --header-background-open: color-mix(in srgb, var(--forest) 98%, transparent);
+  --header-background: color-mix(in srgb, var(--paper) 97%, transparent);
+  --header-background-open: var(--paper);
   --mobile-bar-background: color-mix(in srgb, var(--forest) 96%, transparent);
   --gallery-overlay: color-mix(in srgb, var(--forest) 84%, transparent);
   --lightbox-overlay: color-mix(in srgb, var(--forest-deep) 96%, transparent);
@@ -51,9 +51,7 @@
   --hero-mobile-strong: rgba(7, 28, 22, 0.87);
   --hero-mobile-light: rgba(7, 28, 22, 0.42);
   --hero-mobile-bottom: rgba(7, 28, 22, 0.88);
-  --hero-accent: var(--palette-peach);
-  --hero-discover-text: color-mix(in srgb, var(--white) 92%, transparent);
-  --hero-discover-shadow: color-mix(in srgb, var(--forest-deep) 75%, transparent);
+  --hero-accent: var(--sunlight);
   --hero-booking-surface: color-mix(in srgb, var(--white), var(--palette-cream) 24%);
   --hero-booking-line: color-mix(in srgb, var(--forest) 20%, transparent);
 
@@ -71,6 +69,5 @@
     --accent-text: var(--palette-peach);
     --ink: var(--palette-cream);
     --muted: color-mix(in srgb, var(--palette-cream), var(--forest) 22%);
-    --surface: var(--dark-surface);
   }
 }
