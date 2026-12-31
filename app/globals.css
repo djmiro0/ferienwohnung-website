@@ -1727,8 +1727,21 @@ h3 {
     max-width: calc(100vw - 34px);
   }
 
+  .site-header {
+    background: var(--header-background-open);
+    backdrop-filter: none;
+    overflow: visible;
+  }
+
   .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(70px, auto) auto;
     min-height: 70px;
+  }
+
+  .brand {
+    justify-self: start;
   }
 
   .menu-toggle {
@@ -1744,31 +1757,19 @@ h3 {
   }
 
   .main-navigation {
-    position: absolute;
-    top: 70px;
-    right: 0;
-    left: 0;
-    display: grid;
-    max-height: 0;
-    gap: 0;
-    overflow: hidden;
-    padding-inline: 17px;
-    background: var(--header-background-open);
-    opacity: 0;
-    pointer-events: none;
-    transition: max-height 250ms ease, opacity 180ms ease, padding 250ms ease;
-    visibility: hidden;
+    display: none;
   }
 
   .menu-open .main-navigation {
-    max-height: calc(100dvh - 70px);
-    border-bottom: 1px solid var(--paper-line);
+    display: grid;
+    grid-column: 1 / -1;
+    gap: 0;
+    margin-inline: -8px;
+    padding: 18px 8px 24px;
+    max-height: calc(100vh - 71px);
+    max-height: calc(100dvh - 71px);
     overflow-y: auto;
-    padding-top: 18px;
-    padding-bottom: 24px;
-    opacity: 1;
-    pointer-events: auto;
-    visibility: visible;
+    overscroll-behavior: contain;
   }
 
   .main-navigation > a:not(.button) {
