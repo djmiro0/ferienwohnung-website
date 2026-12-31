@@ -98,6 +98,5 @@ export function createTermsMetadata(locale: Locale): Metadata {
       canonical: localizedPath(locale, "/agb"),
       languages: languageAlternates("/agb"),
     },
-    robots: { index: false },
   };
 }

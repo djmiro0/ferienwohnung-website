@@ -180,8 +180,8 @@
           "Kitchen with a window – Ferienwohnung Langenholtensen",
           "Exterior of the house with a private entrance – Ferienwohnung Langenholtensen",
           "Bathroom with bath and toilet – Ferienwohnung Langenholtensen",
-          "Sunlit living room with dining table and sofa – Ferienwohnung Langenholtensen",
-          "Dining table and TV – Ferienwohnung Langenholtensen",
+          "Bed with a bedside lamp – Ferienwohnung Langenholtensen",
+          "Dining table with chairs by the window – Ferienwohnung Langenholtensen",
           "Sideboard with pictures and flowers – Ferienwohnung Langenholtensen",
           "Kitchenette with hob and sink – Ferienwohnung Langenholtensen",
           "Reading nook with an armchair – Ferienwohnung Langenholtensen",
@@ -235,7 +235,7 @@
     "mailSubject": "Business stay enquiry"
   },
   "booking": {
-    "priceNote": "Nightly rates depend on your dates and group size. The total includes final cleaning. Children aged three and under stay free. Select your dates to see availability and the full price.",
+    "priceNote": "1 night for 2 people from €89, including final cleaning. Children aged three and under stay free. Select your dates to see availability and the full price.",
     "cancellation": "Free cancellation up to 3 days before arrival",
     "eyebrow": "Direct booking",
     "titleLines": ["Choose your dates.", "Book direct."],

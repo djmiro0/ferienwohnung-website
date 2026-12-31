@@ -2,7 +2,7 @@
 
 Moderner, mobile-first Webauftritt für das **City Tiny House** und die
 **Ferienwohnung Langenholtensen**. Die Website wird mit Next.js gebaut und über
-Vercel bereitgestellt. Verfügbarkeit und Preise kommen ausschließlich aus dem
+Vercel bereitgestellt. Verfügbarkeit und verbindliche Gesamtpreise kommen aus dem
 eingebetteten Smoobu-Buchungssystem.
 
 ## Technik
@@ -76,8 +76,8 @@ filtert ihn auf beide Unterkünfte:
 - City Tiny House: `3464021`
 - Ferienwohnung Langenholtensen: `3526331`
 
-Preise oder Verfügbarkeiten dürfen nicht im Repository hinterlegt werden. Sie
-werden live durch Smoobu geladen.
+Der angezeigte Mindestpreis steht in `booking.priceNote` in den drei Sprachdateien
+unter `messages/`. Gesamtpreise und Verfügbarkeiten lädt Smoobu live.
 
 Die sofort sichtbare Buchungssuche übergibt Anreise, Abreise, Gästezahl und
 optional die gewählte Unterkunft an Smoobu. Der vollständige Smoobu-Widget

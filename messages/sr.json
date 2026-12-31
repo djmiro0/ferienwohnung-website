@@ -180,8 +180,8 @@
           "Kuhinja sa prozorom – Ferienwohnung Langenholtensen",
           "Pogled na kuću sa zasebnim ulazom – Ferienwohnung Langenholtensen",
           "Kupatilo sa kadom i WC šoljom – Ferienwohnung Langenholtensen",
-          "Osunčana dnevna soba sa trpezarijskim stolom i sofom – Ferienwohnung Langenholtensen",
-          "Trpezarijski sto i televizor – Ferienwohnung Langenholtensen",
+          "Krevet sa lampom na noćnom stočiću – Ferienwohnung Langenholtensen",
+          "Trpezarijski sto sa stolicama kraj prozora – Ferienwohnung Langenholtensen",
           "Komoda sa slikama i cvećem – Ferienwohnung Langenholtensen",
           "Kuhinjski elementi sa šporetom i sudoperom – Ferienwohnung Langenholtensen",
           "Kutak za čitanje sa foteljom – Ferienwohnung Langenholtensen",
@@ -235,7 +235,7 @@
     "mailSubject": "Upit za poslovni boravak"
   },
   "booking": {
-    "priceNote": "Cena noćenja zavisi od datuma i broja gostiju. Završno čišćenje je uključeno u ukupnu cenu. Deca do navršene četvrte godine borave besplatno. Izaberite datume da vidite ukupnu cenu i dostupnost.",
+    "priceNote": "1 noćenje za 2 osobe od 89 € sa uključenim završnim čišćenjem. Deca do navršene četvrte godine borave besplatno. Izaberite datume da vidite ukupnu cenu i dostupnost.",
     "cancellation": "Besplatno otkazivanje do 3 dana pre dolaska",
     "eyebrow": "Direktna rezervacija",
     "titleLines": ["Izaberite datume.", "Rezervišite direktno."],

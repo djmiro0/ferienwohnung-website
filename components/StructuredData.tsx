@@ -21,7 +21,7 @@ export function StructuredData({ locale, messages, slug }: {
     image: siteUrl + hero.src,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Helene-Weber-Ring 17",
+      streetAddress: "Akazienstraße 9",
       postalCode: "37154",
       addressLocality: "Northeim",
       addressCountry: "DE",

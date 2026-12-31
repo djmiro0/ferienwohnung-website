@@ -180,8 +180,8 @@
           "Küche mit Fenster – Ferienwohnung Langenholtensen",
           "Hausansicht mit eigenem Eingang – Ferienwohnung Langenholtensen",
           "Badezimmer mit Badewanne und WC – Ferienwohnung Langenholtensen",
-          "Wohnzimmer mit Esstisch und Sofa im Sonnenlicht – Ferienwohnung Langenholtensen",
-          "Esstisch und TV – Ferienwohnung Langenholtensen",
+          "Bett mit Nachttischlampe – Ferienwohnung Langenholtensen",
+          "Esstisch mit Stühlen am Fenster – Ferienwohnung Langenholtensen",
           "Sideboard mit Bildern und Blumen – Ferienwohnung Langenholtensen",
           "Küchenzeile mit Herd und Spüle – Ferienwohnung Langenholtensen",
           "Leseecke mit Sessel – Ferienwohnung Langenholtensen",
@@ -235,7 +235,7 @@
     "mailSubject": "Firmenanfrage"
   },
   "booking": {
-    "priceNote": "Der Übernachtungspreis richtet sich nach Reisedaten und Gästezahl. Die Endreinigung ist im Gesamtpreis enthalten. Kinder bis einschließlich drei Jahre übernachten kostenlos. Wählen Sie Ihre Reisedaten, um den Gesamtpreis und freie Termine zu sehen.",
+    "priceNote": "1 Nacht für 2 Personen ab 89 € inkl. Endreinigung. Kinder bis einschließlich drei Jahre übernachten kostenlos. Wählen Sie Ihre Reisedaten, um den Gesamtpreis und freie Termine zu sehen.",
     "cancellation": "Kostenlose Stornierung bis 3 Tage vor Anreise",
     "eyebrow": "Direktreservierung",
     "titleLines": ["Reisedaten wählen.", "Direkt buchen."],
